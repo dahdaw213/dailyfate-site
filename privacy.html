@@ -25,7 +25,7 @@
         <a href="./index.html">Home</a>
         <a href="./privacy.html" aria-current="page">Privacy</a>
         <a href="./terms.html">Terms</a>
-        <a href="mailto:privacy@dailyfate.app" class="nav-cta">Privacy Contact</a>
+        <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer" class="nav-cta">Privacy Contact</a>
       </nav>
     </div>
   </header>
@@ -35,18 +35,18 @@
       <article class="legal-shell">
         <h1>Privacy Policy</h1>
         <div class="legal-meta">
-          <strong>Effective Date:</strong> December 6, 2026 &nbsp;&middot;&nbsp;
-          <strong>Last Updated:</strong> December 6, 2026 &nbsp;&middot;&nbsp;
-          <strong>Applies to:</strong> DailyFate iOS App &amp; dahdaw213.github.io/dailyfate-site
+          <strong>Effective Date:</strong> December 7, 2026 &nbsp;&middot;&nbsp;
+          <strong>Last Updated:</strong> December 7, 2026 &nbsp;&middot;&nbsp;
+          <strong>Applies to:</strong> DailyFate iOS App (v1.2.1, iOS 18.2+) &amp; dahdaw213.github.io/dailyfate-site
         </div>
 
         <div class="callout">
-          <strong>Plain-English Summary:</strong> DailyFate is designed around <strong>local-first storage</strong>. Your full journals, tarot history, and personal memory live on your iPhone by default. When you opt in and send a message, <strong>your current message along with relevant conversation history snippets and memory summaries recalled locally on your device</strong> are encrypted over HTTPS/TLS and sent to third-party AI providers solely to generate coherent, personalized replies. We <strong>never sell your personal data</strong>, never use it for cross-user advertising profiles, and let you clear all local history and memory anytime under <strong>Settings &rarr; Delete All Data</strong>.
+          <strong>Plain-English Summary:</strong> DailyFate is designed around <strong>local-first storage</strong>. Your conversations, selected sanctuary lens (faith tradition, grounded psychology, or symbolic divination), reflection history, and personal memory live on your iPhone by default. When you opt in and send a message, <strong>your current message along with relevant conversation snippets, active lens preference, and compact memory summaries recalled locally on your device</strong> are encrypted over HTTPS/TLS and sent to third-party AI providers solely to generate coherent, personalized replies. We <strong>never sell your personal data</strong>, never use it for cross-user advertising profiles, and let you clear all local history and memory anytime under <strong>Settings &rarr; Delete All Data &amp; Reset Sanctuary</strong>.
         </div>
 
         <h2>1. Who We Are &amp; Contact Information</h2>
         <p>
-          DailyFate (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) operates the DailyFate mobile application for iOS and the website located at <code>https://dahdaw213.github.io/dailyfate-site/</code> (collectively, the &ldquo;Service&rdquo;). If you have any questions or privacy requests, please contact our privacy team at <a href="mailto:privacy@dailyfate.app">privacy@dailyfate.app</a> or general support at <a href="mailto:support@dailyfate.app">support@dailyfate.app</a>.
+          DailyFate (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) operates the DailyFate mobile application for iOS and the website located at <code>https://dahdaw213.github.io/dailyfate-site/</code> (collectively, the &ldquo;Service&rdquo;). If you have any questions, support needs, or privacy requests, please open an issue on our official support tracker at <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> (please avoid posting sensitive personal identifiers in public threads).
         </p>
 
         <h2>2. Data We Process &amp; Where It Lives</h2>
@@ -61,38 +61,38 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Chat Prompts, Recalled Context &amp; Tarot Reflections</strong></td>
-              <td>Stored locally on your iPhone. When you opt in and send a message, your current message along with relevant historical conversation snippets and personal memory summaries recalled locally on your device are transmitted transiently over HTTPS/TLS to third-party AI APIs.</td>
-              <td>Generate coherent, personalized emotional reflections, 3D tarot readings, and optional micro-steps.</td>
+              <td><strong>Chat Prompts, Recalled Context &amp; Ritual Reflections</strong></td>
+              <td>Stored locally on your iPhone. When you opt in and send a message, your current message along with relevant historical conversation snippets, your active ritual draw or card (faith reflection, psychology reframe, Tarot, Runes, I Ching, or Astro-Crystal), and personal memory summaries recalled locally on your device are transmitted transiently over HTTPS/TLS to third-party AI APIs.</td>
+              <td>Generate coherent, personalized companion replies respecting your chosen sanctuary lens.</td>
               <td>No (never used for cross-user ad profiles)</td>
             </tr>
             <tr>
-              <td><strong>Personal Memory &amp; Preferences</strong><br />(name, tone, recurring themes, taboo topics, Saved Moments)</td>
-              <td>Stored locally on-device (SQLite / local app storage). While memory is enabled, compact relevant memory summary snippets are recalled locally and included in encrypted AI requests solely for reply continuity. Optional Apple iCloud sync only if enabled in iOS settings.</td>
-              <td>Provide coherent, gentle next-day continuity and respect your personal boundaries; clearable anytime via <strong>Settings &rarr; Delete All Data</strong>.</td>
+              <td><strong>Personal Memory &amp; Sanctuary Lens Preferences</strong><br />(name, chosen faith/psychology/divination lens, tone, recurring themes, Saved Moments)</td>
+              <td>Stored locally on-device (local app storage). While memory is enabled, compact relevant memory summary snippets are recalled locally and included in encrypted AI requests solely for reply continuity. Optional Apple iCloud sync only if enabled in iOS settings.</td>
+              <td>Keep responses strictly tailored to your worldview, provide gentle next-day continuity, and respect your boundaries; clearable anytime via <strong>Settings &rarr; Delete All Data &amp; Reset Sanctuary</strong>.</td>
               <td>No</td>
             </tr>
             <tr>
-              <td><strong>Voice Sanctuary Audio</strong><br />(optional feature)</td>
-              <td>Streamed in real time via encrypted WebSocket relay to our real-time AI audio processor when you tap the microphone. Not sold or retained for marketing.</td>
-              <td>Deliver low-latency spoken late-night companion replies.</td>
+              <td><strong>Voice Sanctuary Audio</strong><br />(optional hold-to-talk feature)</td>
+              <td>Captured only while you hold the microphone button, then transcribed when you release (turn-by-turn, <strong>not</strong> continuous real-time streaming). On default installations without a remote relay, transcription uses Apple&rsquo;s native <code>SFSpeechRecognizer</code> (preferring on-device recognition via <code>requiresOnDeviceRecognition</code> when supported by your device) and spoken reply playback uses on-device <code>AVSpeechSynthesizer</code>. When an optional authenticated encrypted voice relay is configured, the recorded clip is uploaded transiently over TLS (WSS/HTTPS) for transcription and/or audio reply synthesis, with automatic on-device fallback if the relay is unreachable. Audio is never sold or retained as permanent recordings.</td>
+              <td>Transcribe your hold-to-talk message, generate a companion reply, and play back spoken audio responses.</td>
               <td>No</td>
             </tr>
             <tr>
-              <td><strong>Custom Amulet Prompts &amp; Images</strong></td>
-              <td>Prompt sent transiently to our image generation API; generated lock-screen artwork saved locally on your device.</td>
-              <td>Create personalized luck amulet wallpapers.</td>
+              <td><strong>Custom Keepsake Prompts &amp; Images</strong><br />(blessing cards, grounding anchors, talismans)</td>
+              <td>Rendered on-device or generated transiently via API; exported lock-screen artwork is saved locally on your device only when you choose to save or share.</td>
+              <td>Create personalized 9:16 lock-screen keepsake wallpapers.</td>
               <td>No</td>
             </tr>
             <tr>
               <td><strong>Subscription &amp; Purchase Receipts</strong></td>
               <td>Processed exclusively by Apple via StoreKit 2. We receive anonymized entitlement status only (never your credit card details).</td>
-              <td>Unlock DailyFate Plus or Cosmic Keepsake Packs and restore purchases.</td>
+              <td>Unlock DailyFate Plus or one-time Keepsake Credit Packs and restore purchases.</td>
               <td>No</td>
             </tr>
             <tr>
               <td><strong>Basic Diagnostics &amp; Crash Logs</strong></td>
-              <td>Aggregated, non-advertising app health metrics (e.g., crash reports, feature completion events without personal chat content).</td>
+              <td>Aggregated, non-advertising app health metrics (e.g., crash reports, stability diagnostics without personal chat content).</td>
               <td>Keep the app fast, stable, and bug-free.</td>
               <td>No</td>
             </tr>
@@ -104,10 +104,10 @@
           In accordance with Apple App Store Review Guideline 5.1.2(i) and global privacy standards, DailyFate asks for your <strong>explicit, in-context permission</strong> before sending any text, recalled context, voice, or image prompt off your device to third-party AI model providers.
         </p>
         <ul>
-          <li><strong>What Is Sent When You Message:</strong> Your current message content together with compact, relevant historical conversation snippets and memory summaries recalled locally on your device (when memory is enabled) are encrypted over HTTPS/TLS and sent transiently solely to generate coherent, personalized replies.</li>
-          <li><strong>AI Service Providers:</strong> Depending on the feature you use (chat, deep tarot spread, amulet artwork, or real-time voice), your request may be processed via commercial, paid API tiers operated by <strong>Google Cloud / Vertex AI (Gemini &amp; Imagen)</strong>, <strong>DeepSeek</strong>, or <strong>Anthropic (Claude)</strong>, and routed through our secure Cloud Run relay when configured.</li>
-          <li><strong>No Cross-User Ad Profiling &amp; No Model Training:</strong> We never use your messages or recalled memory snippets for cross-user advertising profiles, and we configure our paid commercial AI API integrations so that your prompts and replies are <strong>not</strong> used by these providers to train their foundation models for other users.</li>
-          <li><strong>Full User Control:</strong> You may pause or revoke AI processing at any time under <strong>Settings &rarr; AI Processing</strong>, disable memory recall, or permanently clear all local history and memory anytime under <strong>Settings &rarr; Delete All Data</strong> (Delete All Data &amp; Reset Sanctuary).</li>
+          <li><strong>What Is Sent When You Message:</strong> Your current message content together with your active sanctuary lens instruction, compact relevant conversation snippets, and memory summaries recalled locally on your device (when memory is enabled) are encrypted over HTTPS/TLS and sent transiently solely to generate coherent, personalized replies.</li>
+          <li><strong>AI Service Providers:</strong> Depending on the feature you use (chat, reflections, symbolic readings, keepsake artwork, or optional cloud-assisted hold-to-talk voice transcription and synthesis), your request may be processed via commercial, paid API tiers operated by <strong>Google Cloud (Gemini)</strong> or <strong>DeepSeek</strong>, routed through our authenticated encrypted HTTPS/WSS Cloud Run relay when configured. Default hold-to-talk voice transcription and playback on clean installs use Apple&rsquo;s native Speech framework (preferring on-device recognition when supported) and <code>AVSpeechSynthesizer</code>.</li>
+          <li><strong>No Cross-User Ad Profiling &amp; No Model Training:</strong> We never use your messages, faith preferences, or recalled memory snippets for cross-user advertising profiles, and we configure our paid commercial AI API integrations so that your prompts and replies are <strong>not</strong> used by these providers to train their foundation models for other users.</li>
+          <li><strong>Full User Control:</strong> You may pause or revoke AI processing at any time under <strong>Settings &rarr; AI Processing</strong>, switch or reset your sanctuary lens, disable memory recall, or permanently clear all local history and memory anytime under <strong>Settings &rarr; Delete All Data &amp; Reset Sanctuary</strong>.</li>
           <li><strong>Sensitive Information Reminder:</strong> Please avoid entering highly sensitive identifiers such as Social Security numbers, government IDs, financial account passwords, or clinical medical records into AI chat fields.</li>
         </ul>
 
@@ -122,8 +122,8 @@
         </p>
         <ol>
           <li><strong>Edit or Clear Memory Only:</strong> Open DailyFate &rarr; <strong>Settings &rarr; Memory &rarr; Manage Memory</strong> to inspect, edit, archive, or tap <strong>Clear Memory Only</strong>.</li>
-          <li><strong>Delete All App Data &amp; Reset Sanctuary In-App:</strong> Open DailyFate &rarr; <strong>Settings &rarr; Privacy &amp; Data &rarr; Delete All Data &amp; Reset Sanctuary</strong> to permanently erase locally stored conversations, memory profiles, cached fortunes, and preferences. Paid reading credits and active Apple subscriptions are preserved. Uninstalling the app also deletes local app sandbox data from iOS.</li>
-          <li><strong>Email Deletion Request:</strong> If you believe any server-side support correspondence, anonymous user identifier, or diagnostic record is associated with you, email <a href="mailto:privacy@dailyfate.app">privacy@dailyfate.app</a> with the subject line <code>Data Deletion Request</code>. We will verify and complete deletion within <strong>30 days</strong>.</li>
+          <li><strong>Delete All App Data &amp; Reset Sanctuary In-App:</strong> Open DailyFate &rarr; <strong>Settings &rarr; Privacy &amp; Data &rarr; Delete All Data &amp; Reset Sanctuary</strong> to permanently erase locally stored conversations, memory profiles, sanctuary lens preference, cached reflections, and settings. Paid reading credits and active Apple subscriptions are preserved. Uninstalling the app also deletes local app sandbox data from iOS.</li>
+          <li><strong>Online Deletion Request:</strong> If you believe any server-side support correspondence, anonymous user identifier, or diagnostic record is associated with you, submit a <code>Data Deletion Request</code> via our official support portal at <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> (without including sensitive chat text). We will review and complete deletion within <strong>30 days</strong>.</li>
         </ol>
         <p>
           Transient API payloads routed through our backend voice relay are kept in memory only for the duration of the active session and are not archived as permanent audio recordings.
@@ -132,11 +132,11 @@
         <h2>6. Your Privacy Rights (EEA / UK GDPR &amp; California CCPA/CPRA)</h2>
         <h3>6.1 European Economic Area (EEA), UK &amp; Swiss Users (GDPR)</h3>
         <p>
-          Where the General Data Protection Regulation (GDPR) applies, we process personal data only under lawful bases: (a) <strong>Consent</strong> (explicit opt-in to cloud AI processing, optional notifications, and optional memory extraction); (b) <strong>Contract Performance</strong> (delivering the app features and StoreKit subscriptions you request); and (c) <strong>Legitimate Interests</strong> (preventing abuse, ensuring security, and fixing crashes). You have the right to access, rectify, erase, restrict, or port your data, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint with your local Data Protection Authority.
+          Where the General Data Protection Regulation (GDPR) applies, we process personal data only under lawful bases: (a) <strong>Consent</strong> (explicit opt-in to cloud AI processing, optional faith/worldview preference styling stored on your device, optional notifications, and optional memory extraction); (b) <strong>Contract Performance</strong> (delivering the app features and StoreKit subscriptions you request); and (c) <strong>Legitimate Interests</strong> (preventing abuse, ensuring security, and fixing crashes). You have the right to access, rectify, erase, restrict, or port your data, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint with your local Data Protection Authority.
         </p>
         <h3>6.2 California Residents (CCPA / CPRA)</h3>
         <p>
-          California residents have the right to know what personal information we collect, request deletion of personal information, correct inaccurate personal information, and receive equal service without discrimination for exercising privacy rights. We do not sell or share personal information for cross-context behavioral advertising. To exercise any right, email <a href="mailto:privacy@dailyfate.app">privacy@dailyfate.app</a>.
+          California residents have the right to know what personal information we collect, request deletion of personal information, correct inaccurate personal information, and receive equal service without discrimination for exercising privacy rights. We do not sell or share personal information for cross-context behavioral advertising. To exercise any right, submit a request via <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a>.
         </p>
 
         <h2>7. International Data Transfers &amp; Security</h2>
@@ -146,7 +146,7 @@
 
         <h2>8. Children&rsquo;s Privacy</h2>
         <p>
-          DailyFate is not directed to children under <strong>13 years of age</strong> (or under <strong>16</strong> in the EEA/UK without verifiable parental consent). We do not knowingly collect personal information from children under these ages. If you believe a child has provided personal data through the Service, please contact <a href="mailto:privacy@dailyfate.app">privacy@dailyfate.app</a> so we can promptly remove it.
+          DailyFate is not directed to children under <strong>13 years of age</strong> (or under <strong>16</strong> in the EEA/UK without verifiable parental consent). We do not knowingly collect personal information from children under these ages. If you believe a child has provided personal data through the Service, please report it via <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> so we can promptly remove it.
         </p>
 
         <h2>9. Changes to This Privacy Policy</h2>
@@ -162,14 +162,14 @@
       <div>
         <div class="brand" style="font-size: 1.05rem; margin-bottom: 10px;">DailyFate</div>
         <p class="footer-disclaimer">
-          &copy; 2026 DailyFate. Questions about your privacy? Email <a href="mailto:privacy@dailyfate.app">privacy@dailyfate.app</a>.
+          &copy; 2026 DailyFate. Questions about your privacy? Visit <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">our Support &amp; Privacy Portal</a>.
         </p>
       </div>
       <div class="footer-links" aria-label="Legal &amp; Support Links">
         <a href="./index.html">Home</a>
         <a href="./privacy.html">Privacy Policy</a>
         <a href="./terms.html">Terms of Service</a>
-        <a href="mailto:support@dailyfate.app">Contact Support</a>
+        <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">Contact Support</a>
       </div>
     </div>
   </footer>
