@@ -630,6 +630,20 @@ h1, h2, h3 {
   border: 1px solid var(--border-gold);
 }
 
+.prelaunch-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(147, 181, 225, 0.14);
+  border: 1px solid rgba(147, 181, 225, 0.36);
+  color: #c4d8f2;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
 .download-banner h2 {
   font-size: clamp(1.55rem, 3.6vw, 2.15rem);
   margin-bottom: 10px;
