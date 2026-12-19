@@ -1,0 +1,30 @@
+{
+  "name": "DailyFate Sanctuary",
+  "short_name": "DailyFate",
+  "description": "Your adaptive personal sanctuary — Faith, Psychology & Divination, tuned to you.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0D18",
+  "theme_color": "#0B0D18",
+  "icons": [
+    {
+      "src": "./assets/app_icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/app_icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/medallion_release_vessel.jpg",
+      "sizes": "720x720",
+      "type": "image/jpeg"
+    }
+  ]
+}
