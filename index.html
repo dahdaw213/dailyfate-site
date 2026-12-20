@@ -1,273 +1,547 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DailyFate — Your Adaptive Personal Sanctuary (Web App &amp; iOS)</title>
-  <meta name="description" content="Faith, Psychology &amp; Divination, tuned to you. Open DailyFate Web Sanctuary free in your browser today — 5 native faith traditions, pure slate-blue secular CBT/ACT psychology, or tactile Tarot, Runes, I Ching &amp; Crystals." />
-  <meta name="theme-color" content="#070a17" />
-  <link rel="icon" type="image/png" sizes="192x192" href="./app/assets/app_icon_192.png" />
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-  <div class="starfield" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="wrapper header-inner">
-      <a class="brand" href="./index.html" aria-label="DailyFate Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="#f2be5c" />
+<!doctype html>
+<html lang="en" data-theme="warm-paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DailyFate — A Brighter Daily Space for Mental Strength &amp; Warm Company</title>
+    <meta
+      name="description"
+      content="DailyFate is a sunlit warm-paper multi-role AI companion space grounded in Growth Mindset, Atomic Habits, Stoicism, and transparent local-first memory."
+    />
+    <meta name="theme-color" content="#f5f4ed" />
+    <link rel="icon" type="image/svg+xml" href="./app/assets/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" data-keep-lang>
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#faf0ea" stroke="#f0d5c8" />
+            <circle cx="20" cy="18" r="7" fill="#c96442" />
+            <g stroke="#c96442" stroke-width="1.8" stroke-linecap="round">
+              <line x1="20" y1="6.5" x2="20" y2="8.8" />
+              <line x1="11.5" y1="10" x2="13.1" y2="11.6" />
+              <line x1="28.5" y1="10" x2="26.9" y2="11.6" />
+              <line x1="8.5" y1="18" x2="10.8" y2="18" />
+              <line x1="29.2" y1="18" x2="31.5" y2="18" />
+            </g>
+            <path d="M11 30.5 C16 26.8, 24 26.8, 29 30.5" stroke="#6b7b3c" stroke-width="2" stroke-linecap="round" />
           </svg>
-        </span>
-        DailyFate
-      </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#features" class="nav-hide-sm">Traditions</a>
-        <a href="#pricing" class="nav-hide-sm">Pricing</a>
-        <a href="./privacy.html">Privacy</a>
-        <a href="./terms.html" class="nav-hide-sm">Terms</a>
-        <a href="./app/" class="nav-cta">Open Web App</a>
-      </nav>
-    </div>
-  </header>
+          <span>DailyFate</span>
+        </a>
 
-  <main>
-    <section class="hero">
-      <div class="wrapper hero-grid">
-        <div>
-          <span class="eyebrow">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
-            </svg>
-            Faith, Psychology &amp; Divination &middot; Tuned to You
-          </span>
-          <h1>Your adaptive <span class="gold-accent">personal sanctuary</span> for heavy nights.</h1>
-          <p class="hero-lead">
-            One quiet core, shaped around what actually comforts you. Choose <strong>Faith &amp; Prayer</strong> across five traditions, <strong>Grounded Psychology</strong> with zero mysticism, or tactile <strong>Tarot, Runes, I Ching &amp; Crystals</strong>&mdash;and switch lenses anytime in one tap.
-          </p>
-          <div class="cta-group">
-            <a class="btn-primary" href="./app/">
-              Open Web Sanctuary Free
-            </a>
-            <a class="btn-secondary" href="#beta-access">iOS App v2.1 (Coming Soon)</a>
-          </div>
-          <div class="hero-micro">
-            <span>✦ Live Web Sanctuary — Free in Browser Today (PWA)</span>
-            <span>✦ iOS App v2.1.0 — Coming Soon to US App Store</span>
-            <span>✦ Strict worldview isolation</span>
-            <span>✦ Local-first private memory</span>
-          </div>
-        </div>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#circle" data-i18n="nav_how">How it works</a>
+          <a href="#toolkit" data-i18n="nav_toolkit">Toolkit</a>
+          <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+        </nav>
 
-        <div class="phone-stage" aria-label="DailyFate iOS adaptive sanctuary preview">
-          <div class="orb-glow" aria-hidden="true"></div>
-          <div class="phone-frame">
-            <div class="phone-screen">
-              <div class="phone-status">
-                <span>2:14 AM</span>
-                <span class="phone-pill">Lens: Adaptive ✦</span>
-              </div>
-              <div class="chat-bubble chat-user">
-                I keep replaying today&rsquo;s conversation in my head and my chest feels tight.
-              </div>
-              <div class="chat-bubble chat-ai">
-                Of course your mind hasn&rsquo;t settled yet after carrying that all day. You don&rsquo;t have to solve tomorrow at 2 a.m. Want a quiet reflection in your chosen lens?
-              </div>
-              <div class="tarot-mini-card">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" stroke="#f2be5c" stroke-width="1.2" opacity="0.6" />
-                  <path d="M12 4.5L13.9 10.1L19.5 12L13.9 13.9L12 19.5L10.1 13.9L4.5 12L10.1 10.1L12 4.5Z" fill="#fae1a4" />
-                </svg>
-                <div class="tarot-mini-label">One Core &middot; Three Worlds</div>
-                <div class="tarot-mini-title">Faith &middot; Psychology &middot; Divination</div>
-                <p class="tarot-mini-step">
-                  Hold a gentle blessing card, reframe a 2 a.m. spiral with secular CBT/ACT, or draw from 3D Tarot, Nordic Runes, I Ching &amp; Crystals.
-                </p>
-                <span class="tarot-mini-btn">Switch lens anytime ✦</span>
-              </div>
-            </div>
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
           </div>
+          <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="header_open">Open App</a>
         </div>
       </div>
-    </section>
+    </header>
 
-    <section id="features" class="section">
-      <div class="wrapper">
-        <div class="section-head">
-          <h2>One calm surface. Never a cluttered wall of buttons.</h2>
-          <p>
-            Pick the perspective that brings you peace. DailyFate transforms its entire stage, daily rituals, keepsake cards, and conversation voice to honor your choice&mdash;without ever mixing in concepts you didn&rsquo;t ask for.
-          </p>
-        </div>
-
-        <div class="card-grid">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 3v18M6 9h12" />
-              </svg>
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow" data-i18n="hero_eyebrow">
+              ☀️ Uplifting AI Circle · Local &amp; Private
             </div>
-            <h3>Faith &amp; Prayer (5 Traditions)</h3>
-            <p>
-              Choose <strong>Christian Grace</strong>, <strong>Buddhist Mindfulness</strong>, <strong>Taoist Flow</strong>, <strong>Islamic Peace</strong>, or <strong>Universal Spirit</strong>. Enjoy devotional reflection cards and long-press blessing keepsakes&mdash;with all tarot and divination tools completely hidden.
+            <h1 data-i18n="hero_h1">
+              A brighter daily space for mental strength, warm company, and real momentum.
+            </h1>
+            <p class="hero-sub" data-i18n="hero_sub">
+              Four thoughtful voices gather around you in one sunlit room — blending positive psychology, Atomic Habits, Growth Mindset, and Stoic clarity. You stay in complete control of what is remembered, plus optional light reflection cards and philosophy wisdom whenever you invite them.
             </p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="12" cy="12" r="9" />
-                <circle cx="12" cy="12" r="4" />
-              </svg>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary btn-lg" href="./app/" data-keep-lang data-i18n="hero_cta_primary">
+                Open DailyFate Web →
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#toolkit" data-i18n="hero_cta_secondary">
+                Explore the toolkit ↓
+              </a>
             </div>
-            <h3>Grounded Psychology</h3>
-            <p>
-              Prefer pure, secular encouragement? Switch to Grounded Psychology for a calm slate-blue sanctuary with <strong>zero mysticism, zero religious language, and no clinical diagnosis</strong>&mdash;just 20 CBT, ACT, and self-compassion reframe cards, calming breath anchors, and steady late-night conversation.
-            </p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <rect x="5" y="2.5" width="14" height="19" rx="2.5" />
-                <path d="M12 7.5L13.3 10.7L16.5 12L13.3 13.3L12 16.5L10.7 13.3L7.5 12L10.7 10.7L12 7.5Z" fill="currentColor" stroke="none" />
-              </svg>
+            <div class="hero-trust">
+              <span data-i18n="trust_local">✓ 100% browser-local by default</span>
+              <span data-i18n="trust_signup">✓ No sign-up wall or ads</span>
+              <span data-i18n="trust_byo">✓ Optional BYO API key</span>
             </div>
-            <h3>Four Tactile Divination Systems</h3>
-            <p>
-              Explore with native CoreHaptics: <strong>3D Tarot</strong> (all 22 custom Major Arcana artworks, 4 three-card spreads &amp; shareable 9:16 spread cards), <strong>Nordic Runes</strong> (24 Elder Futhark stones), <strong>I Ching Oracle</strong> (3 bronze coins &amp; 64 King Wen hexagrams), and <strong>Astrology &amp; Crystals</strong> with 9:16 share cards.
-            </p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z" />
-                <path d="M9.5 12.5l1.8 1.8 3.6-4" />
-              </svg>
-            </div>
-            <h3>Daily Compass, 2-Second Release &amp; 98 Guided Sessions</h3>
-            <p>
-              Start with a 1-tap mood check-in for a shareable 9:16 <strong>Today&rsquo;s Compass</strong>, dissolve one heavy worry in 2 seconds with <strong>Evening Lay It Down</strong>, follow <strong>7-Day Guided Sanctuary Paths</strong> (98 bespoke sessions across all 5 faiths, psychology &amp; divination), and read your private <strong>Weekly Reflection Letter</strong>.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section">
-      <div class="wrapper">
-        <div class="section-head">
-          <h2>Transparent pricing. Zero dark patterns.</h2>
-          <p>
-            Choose your sanctuary lens, complete your first full nightly reflection, and try every core ritual free&mdash;no credit card required upfront. Upgrade via native Apple StoreKit 2 only if it feels like home.
-          </p>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="price-card">
-            <span class="badge">Free Forever</span>
-            <h3 class="price-title">Daily Sanctuary</h3>
-            <div class="price-amount">$0 <span>/ forever</span></div>
-            <p class="price-sub">No card required &middot; No sneaky 3-message wall</p>
-            <ul class="check-list">
-              <li><strong>15 chats/day</strong> across any lens + Today&rsquo;s Compass, Evening &ldquo;Lay It Down&rdquo; Release &amp; Sanctuary Arc</li>
-              <li><strong>Guided Paths Days 1&ndash;2</strong> free on all 6 seven-day journeys + Weekly Reflection Letter + all 5 faith decks, 20 CBT/ACT cards &amp; 1 symbolic draw/day</li>
-              <li>Switch anytime across Faith (5 traditions), Psychology &amp; Divination (strict lens isolation)</li>
-              <li><strong>1st free trial HD keepsake</strong> wallpaper + shared access to any purchased 5-Pack credits</li>
-              <li>2-minute one-time Voice Sanctuary preview &amp; <strong>7 Saved Moments</strong> stored locally</li>
-            </ul>
-            <a class="btn-secondary" href="./app/">Launch DailyFate in Browser (Free)</a>
           </div>
 
-          <div class="price-card featured">
-            <span class="badge">Web Early Access Free &middot; iOS Plus 3-Day Free Trial</span>
-            <h3 class="price-title">DailyFate Plus</h3>
-            <div class="price-amount">$39.99 <span>/ year</span></div>
-            <p class="price-sub">~$3.33/mo equivalent (saves ~85% vs. $4.99/wk billed 52 weeks) &middot; Or $4.99/wk &middot; $9.99/mo</p>
-            <ul class="check-list">
-              <li><strong>High fair-use daily chats (up to 9,999/day)</strong> + cross-day private memory (isolated per lens)</li>
-              <li><strong>All 6 7-Day Guided Paths</strong> (98 bespoke sessions) + unlimited draws across all 4 divination rituals</li>
-              <li><strong>3/day &amp; 60/month HD Keepsakes</strong> (watermark-free 9:19.5 lock-screen wallpapers)</li>
-              <li><strong>90 min/month Voice Sanctuary</strong> (hold-to-talk recording &amp; transcription; spoken replies included)</li>
-              <li><strong>Unlimited Saved Moments</strong> &mdash; downgrading keeps every Saved Moment and Memory intact</li>
-            </ul>
-            <a class="btn-primary" href="./app/">Open Web Early Access Free</a>
+          <aside class="preview-card" aria-label="Live conversation preview">
+            <div class="preview-header">
+              <div class="preview-title-group">
+                <div class="preview-avatars" aria-hidden="true">
+                  <span class="preview-dot sunny">S</span>
+                  <span class="preview-dot claire">C</span>
+                  <span class="preview-dot luma">L</span>
+                </div>
+                <span class="preview-room-name" data-i18n="preview_room">Today's Warm Circle</span>
+              </div>
+              <span class="preview-badge" data-i18n="preview_badge">3 voices active</span>
+            </div>
+
+            <div class="preview-stream">
+              <div class="bubble-user" data-i18n="preview_user">
+                I have a big product review tomorrow morning and my brain keeps overthinking it.
+              </div>
+
+              <div class="bubble-role sunny">
+                <div class="bubble-role-head">
+                  <span data-i18n="role_sunny_name">Sunny · Companion</span>
+                  <span class="bubble-tag" data-i18n="role_sunny_tag">Warm Support</span>
+                </div>
+                <div data-i18n="preview_sunny">
+                  That flutter just means you care deeply about your craft. Take one easy breath — you don't need to nail every word tonight, just show up steady and human.
+                </div>
+              </div>
+
+              <div class="bubble-role claire">
+                <div class="bubble-role-head">
+                  <span data-i18n="role_claire_name">Claire · Mental Strength</span>
+                  <span class="bubble-tag" data-i18n="role_claire_tag">2-Min Habit &amp; Growth</span>
+                </div>
+                <div data-i18n="preview_claire">
+                  Let's shrink the hill: spend 2 minutes writing your top 3 opening bullets on paper. That's a Growth Mindset "not yet" vote for the calm presenter you're becoming.
+                </div>
+              </div>
+
+              <div class="bubble-role luma">
+                <div class="bubble-role-head">
+                  <span data-i18n="role_luma_name">Luma · Light Perspective</span>
+                  <span class="bubble-tag" data-i18n="role_luma_tag">Morning Sun</span>
+                </div>
+                <div data-i18n="preview_luma">
+                  If you want a playful reset after those 3 bullets, draw a warm-paper reflection card to name one bright intention for tomorrow.
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-footer">
+              <span class="preview-pill" data-i18n="preview_habit">Today's 2-Min Habit ✓ · 3 voices active</span>
+              <span data-i18n="preview_memory">Saved to About You (Editable)</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="circle">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker" data-i18n="sec1_kicker">Not a cold prompt box</span>
+            <h2 class="section-title" data-i18n="sec1_title">Your Circle of Four Perspectives</h2>
+            <p class="section-desc" data-i18n="sec1_desc">
+              Toggle voices on or off anytime — enjoy a lively multi-role room or a focused 1-on-1 chat, or @mention the exact friend you want to hear from.
+            </p>
+          </div>
+
+          <div class="roles-grid">
+            <article class="card">
+              <div class="role-icon sunny" aria-hidden="true">☀</div>
+              <div class="card-title-row">
+                <h3 data-i18n="card_sunny_title">Sunny · Companion</h3>
+                <span class="opt-badge on" data-i18n="badge_default_on">Default On</span>
+              </div>
+              <p data-i18n="card_sunny_desc">
+                Your everyday cheerleader and warm listener. Reflects feelings clearly, celebrates small wins sincerely, and helps you exhale before problem-solving.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="role-icon claire" aria-hidden="true">🌿</div>
+              <div class="card-title-row">
+                <h3 data-i18n="card_claire_title">Claire · Mental Strength</h3>
+                <span class="opt-badge on" data-i18n="badge_default_on">Default On</span>
+              </div>
+              <p data-i18n="card_claire_desc">
+                Practical mental strength coach drawing from Growth Mindset, Atomic Habits, Self-Compassion Willpower, Stoic control, and PERMA positive psychology.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="role-icon luma" aria-hidden="true">✦</div>
+              <div class="card-title-row">
+                <h3 data-i18n="card_luma_title">Luma · Light Perspective</h3>
+                <span class="opt-badge on" data-i18n="badge_default_on">Default On</span>
+              </div>
+              <p data-i18n="card_luma_desc">
+                Brings playful, sunlit reframing and optional warm-paper 3-card reflection flips — light botanical inspiration, never gloomy fortune-telling.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="role-icon sage" aria-hidden="true">◎</div>
+              <div class="card-title-row">
+                <h3 data-i18n="card_sage_title">Sage · Philosophy &amp; Faith</h3>
+                <span class="opt-badge" data-i18n="badge_default_off">Off by default · Your choice</span>
+              </div>
+              <p data-i18n="card_sage_desc">
+                Opt-in reflective wisdom across Universal Philosophy, Christian, Buddhist &amp; Zen, Taoist, Islamic, or Hindu traditions — only present when you invite it.
+              </p>
+            </article>
           </div>
         </div>
+      </section>
 
-        <p class="pricing-footnote">
-          Prefer not to subscribe? The <strong>5-Credit Keepsake Pack ($2.99 one-time)</strong> grants a <strong>non-expiring shared pool of 5 credits</strong> usable for HD keepsake wallpapers, extra 3-card Tarot spreads, and extra oracle pulls (explicitly not live voice minutes; zero recurring billing). <strong>Cancel Anytime Guarantee:</strong> Downgrading keeps every Saved Moment and Memory intact (read-only beyond 7 free moments until renewed or trimmed). Subscriptions auto-renew via your Apple ID unless canceled at least 24 hours before renewal in iPhone Settings &rarr; Apple ID &rarr; Subscriptions. See full <a href="./terms.html">Terms of Use</a>.
+      <section class="section" id="toolkit">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker" data-i18n="sec2_kicker">Evidence-backed daily momentum</span>
+            <h2 class="section-title" data-i18n="sec2_title">Daily Mental Strength &amp; Micro-Wins</h2>
+            <p class="section-desc" data-i18n="sec2_desc">
+              Built on positive mental-strength science so every 2-minute check-in leaves you clearer, steadier, and moving forward.
+            </p>
+          </div>
+
+          <div class="toolkit-grid">
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk1_k">Mood &amp; Energy</span>
+              <h3 data-i18n="tk1_t">1-Tap Daily Check-In</h3>
+              <p data-i18n="tk1_d">Log your energy in one tap to receive a tailored uplifting quote and a realistic 2-minute micro-step for today.</p>
+            </article>
+
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk2_k">Atomic Habits</span>
+              <h3 data-i18n="tk2_t">2-Min Identity Votes</h3>
+              <p data-i18n="tk2_d">Track tiny achievable habits that cast real votes for who you're becoming — then celebrate every win directly in the group chat.</p>
+            </article>
+
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk3_k">Stoic Clarity</span>
+              <h3 data-i18n="tk3_t">Control Circle Sorter</h3>
+              <p data-i18n="tk3_d">Separate what is inside your control from outside noise in seconds, turning mental swirl into one calm next move.</p>
+            </article>
+
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk4_k">Growth Mindset</span>
+              <h3 data-i18n="tk4_t">"Not Yet" Reframer</h3>
+              <p data-i18n="tk4_d">Transform harsh fixed-mindset thoughts into honest, encouraging learning steps with zero toxic positivity.</p>
+            </article>
+
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk5_k">Light Rituals</span>
+              <h3 data-i18n="tk5_t">Warm-Paper 3-Card Flip</h3>
+              <p data-i18n="tk5_d">Flip three sunlit botanical paper cards for a fresh symbolic perspective paired with Claire's grounded action step.</p>
+            </article>
+
+            <article class="card">
+              <span class="toolkit-kicker" data-i18n="tk6_k">Shareable Keepsakes</span>
+              <h3 data-i18n="tk6_t">9:16 Sunlit Posters</h3>
+              <p data-i18n="tk6_d">Export crisp warm-paper 1080×1920 posters of your daily momentum or card reflection straight from your browser.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="privacy">
+        <div class="container memory-split">
+          <div>
+            <span class="section-kicker" data-i18n="sec3_kicker">Zero black boxes</span>
+            <h2 class="section-title" data-i18n="sec3_title">Transparent Memory &amp; Privacy First</h2>
+            <p class="section-desc" data-i18n="sec3_desc">
+              See everything DailyFate remembers in plain sight under "About You". Edit any line, delete anything with one confirmation, or add personal goals yourself.
+            </p>
+            <ul class="privacy-points">
+              <li><span class="check-mark">✓</span><span data-i18n="priv_1">All chats, habits, and memories stay locally in your browser (IndexedDB / localStorage) with zero analytics trackers.</span></li>
+              <li><span class="check-mark">✓</span><span data-i18n="priv_2">Works immediately offline/free with the built-in multi-role engine — no account required.</span></li>
+              <li><span class="check-mark">✓</span><span data-i18n="priv_3">Optional BYO API Key (OpenAI-compatible, OpenRouter, or Gemini) stays in your browser and talks directly to your chosen provider.</span></li>
+            </ul>
+          </div>
+
+          <div class="memory-list" aria-label="Transparent memory example">
+            <div class="memory-mock">
+              <div class="memory-mock-top">
+                <span data-i18n="mem1_cat">Important Fact</span>
+                <span data-i18n="mem1_src">AI extracted · Editable</span>
+              </div>
+              <p class="memory-mock-text" data-i18n="mem1_txt">Leading tomorrow's Q2 product review and aiming for calm clarity.</p>
+            </div>
+
+            <div class="memory-mock insight">
+              <div class="memory-mock-top">
+                <span data-i18n="mem2_cat">Growth Insight</span>
+                <span data-i18n="mem2_src">AI extracted · Editable</span>
+              </div>
+              <p class="memory-mock-text" data-i18n="mem2_txt">Writing 3 bullet points on paper reliably quiets pre-meeting overthinking.</p>
+            </div>
+
+            <div class="memory-mock pref">
+              <div class="memory-mock-top">
+                <span data-i18n="mem3_cat">Preference &amp; Goal</span>
+                <span data-i18n="mem3_src">Added by you · Editable</span>
+              </div>
+              <p class="memory-mock-text" data-i18n="mem3_txt">Prefer gentle, concise encouragement and a 10-minute morning walk.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="closing-band">
+          <h2 data-i18n="closing_h2">Ready for a lighter, steadier day?</h2>
+          <p data-i18n="closing_p">
+            Step into your warm-paper circle in under 10 seconds — no sign-up, no noise, just practical daily momentum.
+          </p>
+          <a class="btn btn-primary btn-lg" href="./app/" data-keep-lang data-i18n="closing_cta">
+            Open DailyFate Web →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div>
+            <strong>DailyFate Web v2.0</strong> · <span data-i18n="footer_tag">Warm Paper Mental Strength &amp; Multi-Role AI Circle</span>
+          </div>
+          <div class="footer-links">
+            <a href="./app/" data-keep-lang data-i18n="footer_app">Open App</a>
+            <a href="./privacy.html" data-keep-lang data-i18n="footer_privacy">Privacy Policy</a>
+            <a href="./terms.html" data-keep-lang data-i18n="footer_terms">Terms &amp; AI Disclosure</a>
+          </div>
+        </div>
+        <p class="footer-disclaimer" data-i18n="footer_disc">
+          DailyFate is an AI wellness and reflection companion. It does not provide medical, psychological, clinical therapy, financial, or legal advice, and optional symbolic reflection cards are for self-reflection only. If you are in crisis, please reach out to local emergency services or call/text 988 (US) / 400-161-9995 (CN).
         </p>
       </div>
-    </section>
+    </footer>
 
-    <section class="section">
-      <div class="wrapper">
-        <div class="trust-box">
-          <div class="trust-grid">
-            <div class="trust-item">
-              <h3>Private by Architecture</h3>
-              <p>
-                Zero ad tracking. Zero data brokers. You explicitly opt in before any prompt is sent to AI providers, and you can wipe all memory in one tap.
-              </p>
-            </div>
-            <div class="trust-item">
-              <h3>Reflection, Not Clinical Advice</h3>
-              <p>
-                DailyFate is an AI reflection companion&mdash;not a therapist, clergy member, doctor, or fortune predictor. Reflections, reframes, and symbolic draws help you pause and breathe.
-              </p>
-            </div>
-            <div class="trust-item">
-              <h3>Real Crisis Support</h3>
-              <p>
-                If you are in distress or feel unsafe, please call or text <strong>988</strong> (US &amp; Canada), call <strong>116 123</strong> (UK Samaritans), or reach your local emergency services.
-              </p>
-            </div>
-          </div>
-        </div>
+    <script>
+      (function () {
+        var STORAGE_KEY = 'dailyfate_v2_lang';
+        var copy = {
+          en: {
+            title: 'DailyFate — A Brighter Daily Space for Mental Strength & Warm Company',
+            nav_how: 'How it works',
+            nav_toolkit: 'Toolkit',
+            nav_privacy: 'Privacy',
+            header_open: 'Open App',
+            hero_eyebrow: '☀️ Uplifting AI Circle · Local & Private',
+            hero_h1: 'A brighter daily space for mental strength, warm company, and real momentum.',
+            hero_sub: 'Four thoughtful voices gather around you in one sunlit room — blending positive psychology, Atomic Habits, Growth Mindset, and Stoic clarity. You stay in complete control of what is remembered, plus optional light reflection cards and philosophy wisdom whenever you invite them.',
+            hero_cta_primary: 'Open DailyFate Web →',
+            hero_cta_secondary: 'Explore the toolkit ↓',
+            trust_local: '✓ 100% browser-local by default',
+            trust_signup: '✓ No sign-up wall or ads',
+            trust_byo: '✓ Optional BYO API key',
+            preview_room: "Today's Warm Circle",
+            preview_badge: '3 voices active',
+            preview_user: 'I have a big product review tomorrow morning and my brain keeps overthinking it.',
+            role_sunny_name: 'Sunny · Companion',
+            role_sunny_tag: 'Warm Support',
+            preview_sunny: "That flutter just means you care deeply about your craft. Take one easy breath — you don't need to nail every word tonight, just show up steady and human.",
+            role_claire_name: 'Claire · Mental Strength',
+            role_claire_tag: '2-Min Habit & Growth',
+            preview_claire: 'Let\'s shrink the hill: spend 2 minutes writing your top 3 opening bullets on paper. That\'s a Growth Mindset "not yet" vote for the calm presenter you\'re becoming.',
+            role_luma_name: 'Luma · Light Perspective',
+            role_luma_tag: 'Morning Sun',
+            preview_luma: 'If you want a playful reset after those 3 bullets, draw a warm-paper reflection card to name one bright intention for tomorrow.',
+            preview_habit: "Today's 2-Min Habit ✓ · 3 voices active",
+            preview_memory: 'Saved to About You (Editable)',
+            sec1_kicker: 'Not a cold prompt box',
+            sec1_title: 'Your Circle of Four Perspectives',
+            sec1_desc: 'Toggle voices on or off anytime — enjoy a lively multi-role room or a focused 1-on-1 chat, or @mention the exact friend you want to hear from.',
+            card_sunny_title: 'Sunny · Companion',
+            card_claire_title: 'Claire · Mental Strength',
+            card_luma_title: 'Luma · Light Perspective',
+            card_sage_title: 'Sage · Philosophy & Faith',
+            badge_default_on: 'Default On',
+            badge_default_off: 'Off by default · Your choice',
+            card_sunny_desc: 'Your everyday cheerleader and warm listener. Reflects feelings clearly, celebrates small wins sincerely, and helps you exhale before problem-solving.',
+            card_claire_desc: 'Practical mental strength coach drawing from Growth Mindset, Atomic Habits, Self-Compassion Willpower, Stoic control, and PERMA positive psychology.',
+            card_luma_desc: 'Brings playful, sunlit reframing and optional warm-paper 3-card reflection flips — light botanical inspiration, never gloomy fortune-telling.',
+            card_sage_desc: 'Opt-in reflective wisdom across Universal Philosophy, Christian, Buddhist & Zen, Taoist, Islamic, or Hindu traditions — only present when you invite it.',
+            sec2_kicker: 'Evidence-backed daily momentum',
+            sec2_title: 'Daily Mental Strength & Micro-Wins',
+            sec2_desc: 'Built on positive mental-strength science so every 2-minute check-in leaves you clearer, steadier, and moving forward.',
+            tk1_k: 'Mood & Energy',
+            tk1_t: '1-Tap Daily Check-In',
+            tk1_d: 'Log your energy in one tap to receive a tailored uplifting quote and a realistic 2-minute micro-step for today.',
+            tk2_k: 'Atomic Habits',
+            tk2_t: '2-Min Identity Votes',
+            tk2_d: "Track tiny achievable habits that cast real votes for who you're becoming — then celebrate every win directly in the group chat.",
+            tk3_k: 'Stoic Clarity',
+            tk3_t: 'Control Circle Sorter',
+            tk3_d: 'Separate what is inside your control from outside noise in seconds, turning mental swirl into one calm next move.',
+            tk4_k: 'Growth Mindset',
+            tk4_t: '"Not Yet" Reframer',
+            tk4_d: 'Transform harsh fixed-mindset thoughts into honest, encouraging learning steps with zero toxic positivity.',
+            tk5_k: 'Light Rituals',
+            tk5_t: 'Warm-Paper 3-Card Flip',
+            tk5_d: "Flip three sunlit botanical paper cards for a fresh symbolic perspective paired with Claire's grounded action step.",
+            tk6_k: 'Shareable Keepsakes',
+            tk6_t: '9:16 Sunlit Posters',
+            tk6_d: 'Export crisp warm-paper 1080×1920 posters of your daily momentum or card reflection straight from your browser.',
+            sec3_kicker: 'Zero black boxes',
+            sec3_title: 'Transparent Memory & Privacy First',
+            sec3_desc: 'See everything DailyFate remembers in plain sight under "About You". Edit any line, delete anything with one confirmation, or add personal goals yourself.',
+            priv_1: 'All chats, habits, and memories stay locally in your browser (IndexedDB / localStorage) with zero analytics trackers.',
+            priv_2: 'Works immediately offline/free with the built-in multi-role engine — no account required.',
+            priv_3: 'Optional BYO API Key (OpenAI-compatible, OpenRouter, or Gemini) stays in your browser and talks directly to your chosen provider.',
+            mem1_cat: 'Important Fact',
+            mem1_src: 'AI extracted · Editable',
+            mem1_txt: "Leading tomorrow's Q2 product review and aiming for calm clarity.",
+            mem2_cat: 'Growth Insight',
+            mem2_src: 'AI extracted · Editable',
+            mem2_txt: 'Writing 3 bullet points on paper reliably quiets pre-meeting overthinking.',
+            mem3_cat: 'Preference & Goal',
+            mem3_src: 'Added by you · Editable',
+            mem3_txt: 'Prefer gentle, concise encouragement and a 10-minute morning walk.',
+            closing_h2: 'Ready for a lighter, steadier day?',
+            closing_p: 'Step into your warm-paper circle in under 10 seconds — no sign-up, no noise, just practical daily momentum.',
+            closing_cta: 'Open DailyFate Web →',
+            footer_tag: 'Warm Paper Mental Strength & Multi-Role AI Circle',
+            footer_app: 'Open App',
+            footer_privacy: 'Privacy Policy',
+            footer_terms: 'Terms & AI Disclosure',
+            footer_disc: 'DailyFate is an AI wellness and reflection companion. It does not provide medical, psychological, clinical therapy, financial, or legal advice, and optional symbolic reflection cards are for self-reflection only. If you are in crisis, please reach out to local emergency services or call/text 988 (US) / 400-161-9995 (CN).'
+          },
+          zh: {
+            title: 'DailyFate — 把每一天过得更有心力、更轻盈、更笃定',
+            nav_how: '多角色空间',
+            nav_toolkit: '心力工具箱',
+            nav_privacy: '记忆与隐私',
+            header_open: '打开应用',
+            hero_eyebrow: '☀️ 积极向上的多角色 AI 陪伴空间 · 本地隐私保护',
+            hero_h1: '把每一天过得更有心力、更轻盈、更笃定。',
+            hero_sub: '四个温暖而各有侧重的 AI 伙伴围坐在一间向阳的暖纸小屋里，融合积极心理学、原子习惯、成长型思维与斯多葛智慧。每一条记忆都透明可编辑，还有按需开启的轻盈翻牌与哲学智慧。',
+            hero_cta_primary: '开启今日好状态 →',
+            hero_cta_secondary: '看看里面有什么 ↓',
+            trust_local: '✓ 默认 100% 浏览器本地存储',
+            trust_signup: '✓ 无需注册、无广告打扰',
+            trust_byo: '✓ 支持自带 API Key',
+            preview_room: '今日向阳群聊',
+            preview_badge: '3 位伙伴在线',
+            preview_user: '明天上午有个重要产品评审，脑子一直忍不住反复推演，有点紧张。',
+            role_sunny_name: '暖阳 · 日常陪伴',
+            role_sunny_tag: '温暖接住',
+            preview_sunny: '会紧张恰恰说明你非常在意这次表达。先轻轻呼一口气——今晚不用追求逐字完美，只要明天带着笃定和真诚上场就很好。',
+            role_claire_name: '清明 · 心力成长',
+            role_claire_tag: '2 分钟行动 · 成长思维',
+            preview_claire: '我们把山坡变平一点：花 2 分钟在纸上写下开场的 3 个关键词。这就是给「沉稳表达者」这个身份投下的一张原子习惯选票。',
+            role_luma_name: '星禾 · 轻盈灵感',
+            role_luma_tag: '晨光视角',
+            preview_luma: '写完这 3 个词后如果想换换心情，随时翻一张暖纸灵感卡，给明天定一个明亮的小意图。',
+            preview_habit: '今日 2 分钟微习惯 ✓ · 3 位伙伴在线',
+            preview_memory: '已记入「关于你」（随时可编辑）',
+            sec1_kicker: '不是冷冰冰的聊天框',
+            sec1_title: '4 个温暖视角，陪你把事情想通',
+            sec1_desc: '随时点亮或暂停任意角色——既能享受热热闹闹的多视角共创，也能一键切回 1 对 1 专注对话，或用 @ 点名你想听谁说。',
+            card_sunny_title: '暖阳 · 日常陪伴',
+            card_claire_title: '清明 · 心力成长',
+            card_luma_title: '星禾 · 轻盈灵感',
+            card_sage_title: '闻道 · 哲学与信仰',
+            badge_default_on: '默认开启',
+            badge_default_off: '默认关闭 · 按需开启',
+            card_sunny_desc: '你身边的日常打气官和温暖倾听者。先真诚看见情绪、肯定微小进步，再陪你舒展心情。',
+            card_claire_desc: '实用心力教练，融合成长型思维（“暂时还没”）、原子习惯、自我关怀意志力、斯多葛控制圈与 PERMA 积极心理学。',
+            card_luma_desc: '带来明亮轻盈的换框视角与可选暖纸三卡翻牌仪式——自然植物插画灵感，拒绝阴郁神秘论。',
+            card_sage_desc: '按需开启的人文与信仰智慧，涵盖普世哲学、基督、禅意佛学、道家、伊斯兰与印度哲学传统，绝不强行推送。',
+            sec2_kicker: 'B.1 心力赋能正循环',
+            sec2_title: '每日心力工具箱与微胜利',
+            sec2_desc: '用科学且轻盈的每日 2 分钟练习，把内耗变成清晰、平静与真实行动感。',
+            tk1_k: '状态晴雨表',
+            tk1_t: '一键每日能量打卡',
+            tk1_d: '轻点当下状态，立刻获得契合心境的鼓舞短句与今天就能做到的 2 分钟微行动。',
+            tk2_k: '原子习惯',
+            tk2_t: '2 分钟身份投票',
+            tk2_d: '勾选微小可达成的日常微习惯，为理想中的自己投下一票，还能一键发到群聊里庆祝。',
+            tk3_k: '斯多葛智慧',
+            tk3_t: '可控 / 不可控分拣圈',
+            tk3_d: '几秒把心里的烦心事分成“我能掌控的”和“外界噪音”，迅速聚焦当下唯一值得做的事。',
+            tk4_k: '成长型思维',
+            tk4_t: '“暂时还没”重塑器',
+            tk4_d: '把苛刻的自我否定转化为诚实、有力量、可学习的下一步，拒绝虚浮鸡汤。',
+            tk5_k: '轻盈仪式',
+            tk5_t: '暖纸三卡翻牌室',
+            tk5_d: '翻开三张阳光纸面植物灵感卡，收获星禾的柔和洞察与清明给出的落地 2 分钟行动。',
+            tk6_k: '温暖留念',
+            tk6_t: '9:16 暖纸分享海报',
+            tk6_d: '在浏览器本地一键导出 1080×1920 高清阳光暖纸海报，留存今日好状态或翻牌灵感。',
+            sec3_kicker: '透明、可控、无黑盒',
+            sec3_title: '看得见的记忆 · 100% 本地隐私',
+            sec3_desc: '在「关于你」面板里，AI 记住了什么一目了然。每一条都标明来源，支持随时编辑、二次确认删除，或手动添加目标。',
+            priv_1: '所有对话、微习惯与记忆均仅保存在你的浏览器本地（IndexedDB / localStorage），零行为追踪。',
+            priv_2: '内置多角色引擎开箱免费可用，无需注册账号，断网也能正常陪伴。',
+            priv_3: '可选配置自带 API Key（兼容 OpenAI / OpenRouter / Gemini），密钥仅存本地，直连你选择的服务商。',
+            mem1_cat: '重要事实',
+            mem1_src: 'AI 提取 · 可编辑',
+            mem1_txt: '明天上午要主讲 Q2 产品评审，希望能沉稳清晰地表达重点。',
+            mem2_cat: '成长洞察',
+            mem2_src: 'AI 提取 · 可编辑',
+            mem2_txt: '把开场 3 个要点写在纸上，能很快平复会前的过度思虑。',
+            mem3_cat: '偏好与目标',
+            mem3_src: '手动添加 · 可编辑',
+            mem3_txt: '喜欢温和简洁的鼓励方式，每天早上坚持散步 10 分钟。',
+            closing_h2: '准备好开启更轻盈笃定的一天了吗？',
+            closing_p: '10 秒走进你的暖纸多角色陪伴空间——无需注册、没有杂音，只有温和真实的日常前行力量。',
+            closing_cta: '开启今日好状态 →',
+            footer_tag: '暖纸心力成长与多角色 AI 陪伴空间',
+            footer_app: '打开应用',
+            footer_privacy: '隐私政策',
+            footer_terms: '使用条款与 AI 声明',
+            footer_disc: 'DailyFate 是面向日常心力支持与自我反思的 AI 陪伴工具，不提供医疗、心理临床诊疗、财务或法律建议；可选象征翻牌仅用于轻盈自我探索。如你正面临紧急心理危机，请联系当地急救或致电心理援助热线 400-161-9995 / 12320 / 988（美国）。'
+          }
+        };
 
-        <div id="beta-access" class="download-banner">
-          <span class="prelaunch-badge">Live Web Sanctuary Free Today &middot; iOS App v2.1.0 Coming Soon</span>
-          <h2>Ready for a quieter night?</h2>
-          <p>
-            Step into <strong>DailyFate Web Sanctuary</strong> free in your browser right now (mobile &amp; desktop PWA, zero account required). Native <strong>iPhone App v2.1.0 (iOS 18.2+)</strong> is coming soon to the US App Store.
-          </p>
-          <div class="cta-group" style="justify-content: center;">
-            <a class="btn-primary" href="./app/">
-              Launch DailyFate in Browser
-            </a>
-            <a class="btn-secondary" href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">
-              Request iOS TestFlight
-            </a>
-            <a class="btn-secondary" href="./privacy.html">Read Privacy Policy</a>
-          </div>
-          <div id="support" class="support-meta">
-            <span><strong>Support &amp; Privacy Portal:</strong> <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">github.com/dahdaw213/dailyfate-site/issues</a></span>
-            <span>Private handoff available upon request &middot; Avoid posting personal details publicly</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+        function resolveLang() {
+          var params = new URLSearchParams(window.location.search);
+          var q = (params.get('lang') || '').toLowerCase();
+          if (q === 'en' || q === 'zh') return q;
+          try {
+            var saved = localStorage.getItem(STORAGE_KEY);
+            if (saved === 'en' || saved === 'zh') return saved;
+          } catch (e) {}
+          return (navigator.language || 'en').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        }
 
-  <footer class="site-footer">
-    <div class="wrapper footer-inner">
-      <div>
-        <div class="brand" style="font-size: 1.05rem; margin-bottom: 10px;">DailyFate</div>
-        <p class="footer-disclaimer">
-          &copy; 2026 DailyFate. All rights reserved. DailyFate is an AI-powered personal sanctuary intended strictly for entertainment, journaling, devotional inspiration, and gentle self-reflection. It is not a substitute for professional medical, mental health, legal, financial, or pastoral advice.
-        </p>
-      </div>
-      <div class="footer-links" aria-label="Legal &amp; Support Links">
-        <a href="./index.html">Home</a>
-        <a href="./app/">Web Sanctuary</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Service</a>
-        <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">Contact Support</a>
-      </div>
-    </div>
-  </footer>
-</body>
+        function applyLang(lang) {
+          var dict = copy[lang] || copy.en;
+          document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+          document.title = dict.title;
+          try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var key = el.getAttribute('data-i18n');
+            if (dict[key]) el.textContent = dict[key];
+          });
+
+          document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+            var active = btn.getAttribute('data-set-lang') === lang;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+
+          document.querySelectorAll('a[data-keep-lang]').forEach(function (link) {
+            var raw = link.getAttribute('data-base-href') || link.getAttribute('href');
+            link.setAttribute('data-base-href', raw);
+            var clean = raw.split('?')[0];
+            link.setAttribute('href', clean + '?lang=' + lang);
+          });
+        }
+
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var next = btn.getAttribute('data-set-lang');
+            applyLang(next);
+            try {
+              var url = new URL(window.location.href);
+              url.searchParams.set('lang', next);
+              window.history.replaceState({}, '', url.toString());
+            } catch (e) {}
+          });
+        });
+
+        applyLang(resolveLang());
+      })();
+    </script>
+  </body>
 </html>

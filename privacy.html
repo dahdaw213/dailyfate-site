@@ -1,186 +1,170 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — DailyFate</title>
-  <meta name="description" content="DailyFate Privacy Policy: local-first on-device memory, explicit third-party AI consent, zero ad tracking, GDPR/CCPA rights, and one-tap data deletion." />
-  <meta name="theme-color" content="#070a17" />
-  <link rel="icon" type="image/png" sizes="192x192" href="./app/assets/app_icon_192.png" />
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-  <div class="starfield" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="wrapper header-inner">
-      <a class="brand" href="./index.html" aria-label="DailyFate Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" fill="#f2be5c" />
+<!doctype html>
+<html lang="en" data-theme="warm-paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — DailyFate</title>
+    <meta name="theme-color" content="#f5f4ed" />
+    <link rel="icon" type="image/svg+xml" href="./app/assets/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" data-keep-lang>
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#faf0ea" stroke="#f0d5c8" />
+            <circle cx="20" cy="18" r="7" fill="#c96442" />
+            <path d="M11 30.5 C16 26.8, 24 26.8, 29 30.5" stroke="#6b7b3c" stroke-width="2" stroke-linecap="round" />
           </svg>
-        </span>
-        DailyFate
-      </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="./index.html">Home</a>
-        <a href="./app/">Web App</a>
-        <a href="./privacy.html" aria-current="page">Privacy</a>
-        <a href="./terms.html">Terms</a>
-        <a href="./app/" class="nav-cta">Open Web Sanctuary</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="legal-main">
-    <div class="wrapper">
-      <article class="legal-shell">
-        <h1>Privacy Policy</h1>
-        <div class="legal-meta">
-          <strong>Effective Date:</strong> December 17, 2026 &nbsp;&middot;&nbsp;
-          <strong>Last Updated:</strong> December 17, 2026 &nbsp;&middot;&nbsp;
-          <strong>Applies to:</strong> DailyFate Web Sanctuary (v1.0 PWA at /app/), DailyFate iOS App (v2.1, iOS 18.2+) &amp; dahdaw213.github.io/dailyfate-site
+          <span>DailyFate</span>
+        </a>
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+          </div>
+          <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
         </div>
-
-        <div class="callout">
-          <strong>Plain-English Summary:</strong> DailyFate (Web Sanctuary v1.0 PWA &amp; iOS v2.1) is designed around <strong>local-first storage</strong>. Your conversations, selected sanctuary lens (5-tradition Faith &amp; Prayer, Grounded Psychology with zero mysticism, Mystic &amp; Divination, or Explore All), reflection history, Saved Moments, and personal memory live locally on your device (in browser <code>localStorage</code> on Web, or on-device storage on iOS) by default. In the Web Sanctuary, Cloud AI Processing defaults <strong>OFF</strong> — meaning zero external network calls are made unless you explicitly enable it and supply a relay endpoint. We <strong>never sell your personal data</strong>, never use it for cross-user advertising profiles, and let you export a JSON backup or clear all local history and memory anytime under <strong>Settings &rarr; Delete All Local Data &amp; Reset Sanctuary</strong>.
-        </div>
-
-        <h2>1. Who We Are &amp; Contact Information</h2>
-        <p>
-          DailyFate (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) operates the DailyFate mobile application for iOS and the website located at <code>https://dahdaw213.github.io/dailyfate-site/</code> (collectively, the &ldquo;Service&rdquo;). If you have any questions, support needs, or privacy requests, please open an issue on our official support tracker at <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> (please avoid posting sensitive personal identifiers in public threads).
-        </p>
-
-        <h2>2. Data We Process &amp; Where It Lives</h2>
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Data Category</th>
-              <th>Where Stored / Processed</th>
-              <th>Purpose</th>
-              <th>Used for Tracking or Ads?</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Chat Prompts, Recalled Context &amp; Ritual Reflections</strong></td>
-              <td>Stored locally on your iPhone. When you opt in and send a message, your current message along with relevant historical conversation snippets, your active ritual draw or card (faith reflection, psychology reframe, Tarot, Runes, I Ching, or Astro-Crystal), and personal memory summaries recalled locally on your device are transmitted transiently over HTTPS/TLS to third-party AI APIs.</td>
-              <td>Generate coherent, personalized companion replies respecting your chosen sanctuary lens.</td>
-              <td>No (never used for cross-user ad profiles)</td>
-            </tr>
-            <tr>
-              <td><strong>Personal Memory, Sanctuary Rhythm &amp; Lens Preferences</strong><br />(name, chosen 5-tradition faith / secular psychology / divination lens, tone, recurring themes, 1-tap mood check-ins, evening worry release logs, 7-Day Path progress, Weekly Reflection Letters, up to 7 Saved Moments on Free or unlimited on Plus &mdash; downgrading keeps every moment and memory intact)</td>
-              <td>Stored locally on-device (local app storage). While memory is enabled, compact relevant memory summary snippets are recalled locally and included in encrypted AI requests solely for reply continuity. Optional Apple iCloud sync only if enabled in iOS settings.</td>
-              <td>Keep responses strictly tailored to your worldview, provide gentle next-day continuity, and respect your boundaries; clearable anytime via <strong>Settings &rarr; Delete All Data &amp; Reset Sanctuary</strong>.</td>
-              <td>No</td>
-            </tr>
-            <tr>
-              <td><strong>Voice Sanctuary Audio</strong><br />(optional hold-to-talk feature)</td>
-              <td>Captured only while you hold the microphone button, then transcribed when you release (turn-by-turn, <strong>not</strong> continuous real-time streaming). On default installations without a remote relay, transcription uses Apple&rsquo;s native <code>SFSpeechRecognizer</code> (preferring on-device recognition via <code>requiresOnDeviceRecognition</code> when supported by your device) and spoken reply playback uses on-device <code>AVSpeechSynthesizer</code>. When an optional authenticated encrypted voice relay is configured, the recorded clip is uploaded transiently over TLS (WSS/HTTPS) for transcription and/or audio reply synthesis, with automatic on-device fallback if the relay is unreachable. Audio is never sold or retained as permanent recordings.</td>
-              <td>Transcribe your hold-to-talk message, generate a companion reply, and play back spoken audio responses.</td>
-              <td>No</td>
-            </tr>
-            <tr>
-              <td><strong>Custom Keepsake Prompts &amp; Images</strong><br />(blessing cards, grounding anchors, talismans)</td>
-              <td>Rendered on-device or generated transiently via API; exported lock-screen artwork is saved locally on your device only when you choose to save or share.</td>
-              <td>Create personalized 9:16 lock-screen keepsake wallpapers.</td>
-              <td>No</td>
-            </tr>
-            <tr>
-              <td><strong>Subscription &amp; Purchase Receipts</strong></td>
-              <td>Processed exclusively by Apple via StoreKit 2 (DailyFate Plus at $4.99/wk, $9.99/mo, or $39.99/yr with 3-day free trial when eligible; optional $2.99 one-time 5-Credit Keepsake Pack, <code>com.dailyfate.keepsake.pack5</code>). We receive anonymized entitlement status only (never your credit card details).</td>
-              <td>Unlock DailyFate Plus or one-time Keepsake Credit Packs and restore purchases.</td>
-              <td>No</td>
-            </tr>
-            <tr>
-              <td><strong>Web Sanctuary Browser Storage &amp; PWA Assets</strong><br />(<code>localStorage</code>, optional Add to Home Screen manifest &amp; browser Web Speech playback)</td>
-              <td>Stored strictly inside your own browser&rsquo;s <code>localStorage</code>. All 27 sanctuary artworks and Canvas 9:16 / HD lock-screen PNG exports render locally in your browser without uploading your text. Optional read-aloud uses your browser&rsquo;s native Web Speech API (<code>speechSynthesis</code>) with zero third-party audio upload when Cloud AI Processing is OFF.</td>
-              <td>Provide an instant, zero-account private web sanctuary with exportable JSON backups and one-tap local reset.</td>
-              <td>No</td>
-            </tr>
-            <tr>
-              <td><strong>Basic Diagnostics &amp; Crash Logs</strong></td>
-              <td>Aggregated, non-advertising app health metrics (e.g., crash reports, stability diagnostics without personal chat content).</td>
-              <td>Keep the app fast, stable, and bug-free.</td>
-              <td>No</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <h2>3. Third-Party AI Processing &amp; Explicit Opt-In Consent</h2>
-        <p>
-          In accordance with Apple App Store Review Guideline 5.1.2(i) and global privacy standards, DailyFate asks for your <strong>explicit, in-context permission</strong> before sending any text, recalled context, voice, or image prompt off your device to third-party AI model providers.
-        </p>
-        <ul>
-          <li><strong>What Is Sent When You Message:</strong> Your current message content together with your active sanctuary lens instruction, compact relevant conversation snippets, and memory summaries recalled locally on your device (when memory is enabled) are encrypted over HTTPS/TLS and sent transiently solely to generate coherent, personalized replies.</li>
-          <li><strong>AI Service Providers:</strong> Depending on the feature you use (chat, reflections, symbolic readings, keepsake artwork, or optional cloud-assisted hold-to-talk voice transcription and synthesis), your request may be processed via commercial, paid API tiers operated by <strong>Google Cloud (Gemini)</strong> or <strong>DeepSeek</strong>, routed through our authenticated encrypted HTTPS/WSS Cloud Run relay when configured. Default hold-to-talk voice transcription and playback on clean installs use Apple&rsquo;s native Speech framework (preferring on-device recognition when supported) and <code>AVSpeechSynthesizer</code>.</li>
-          <li><strong>No Cross-User Ad Profiling &amp; No Model Training:</strong> We never use your messages, faith preferences, or recalled memory snippets for cross-user advertising profiles, and we configure our paid commercial AI API integrations so that your prompts and replies are <strong>not</strong> used by these providers to train their foundation models for other users.</li>
-          <li><strong>Full User Control:</strong> You may pause or revoke AI processing at any time under <strong>Settings &rarr; AI Processing</strong>, switch or reset your sanctuary lens, disable memory recall, or permanently clear all local history and memory anytime under <strong>Settings &rarr; Delete All Data &amp; Reset Sanctuary</strong>.</li>
-          <li><strong>Sensitive Information Reminder:</strong> Please avoid entering highly sensitive identifiers such as Social Security numbers, government IDs, financial account passwords, or clinical medical records into AI chat fields.</li>
-        </ul>
-
-        <h2>4. No Selling, No Cross-App Ad Tracking</h2>
-        <p>
-          We do <strong>not</strong> sell or &ldquo;share&rdquo; (as defined under California CCPA/CPRA) your personal information with data brokers or third-party advertising networks. DailyFate sets Apple&rsquo;s privacy manifest flag <code>NSPrivacyTracking</code> to <code>false</code> and does not access your device&rsquo;s advertising identifier (IDFA).
-        </p>
-
-        <h2>5. Data Retention &amp; How to Delete Your Data or Account</h2>
-        <p>
-          Because DailyFate is local-first, you control how long your data remains on your device:
-        </p>
-        <ol>
-          <li><strong>Edit or Clear Memory Only:</strong> Open DailyFate &rarr; <strong>Settings &rarr; Memory &rarr; Manage Memory</strong> to inspect, edit, archive, or tap <strong>Clear Memory Only</strong>.</li>
-          <li><strong>Delete All App Data &amp; Reset Sanctuary In-App:</strong> Open DailyFate &rarr; <strong>Settings &rarr; Privacy &amp; Data &rarr; Delete All Data &amp; Reset Sanctuary</strong> to permanently erase locally stored conversations, memory profiles, sanctuary lens preference, mood check-ins, worry release logs, 7-Day Path progress, cached reflections, and settings. Paid reading credits, active Apple subscriptions, and device-level one-time free gift counters remain preserved in Apple Keychain. Uninstalling the app also deletes local app sandbox data from iOS.</li>
-          <li><strong>Private Data Deletion &amp; Privacy Requests:</strong> Because DailyFate stores personal reflections locally on your iPhone, in-app deletion removes your history immediately. If you believe any server-side support correspondence or diagnostic record is associated with you, submit a minimal request (do <strong>not</strong> include sensitive chat text or personal identifiers in public threads) via <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> asking for a private contact handoff, and we will complete verification and deletion within <strong>30 days</strong>.</li>
-        </ol>
-        <p>
-          Transient API payloads routed through our backend voice relay are kept in memory only for the duration of the active session and are not archived as permanent audio recordings.
-        </p>
-
-        <h2>6. Your Privacy Rights (EEA / UK GDPR &amp; California CCPA/CPRA)</h2>
-        <h3>6.1 European Economic Area (EEA), UK &amp; Swiss Users (GDPR)</h3>
-        <p>
-          Where the General Data Protection Regulation (GDPR) applies, we process personal data only under lawful bases: (a) <strong>Consent</strong> (explicit opt-in to cloud AI processing, optional faith/worldview preference styling stored on your device, optional notifications, and optional memory extraction); (b) <strong>Contract Performance</strong> (delivering the app features and StoreKit subscriptions you request); and (c) <strong>Legitimate Interests</strong> (preventing abuse, ensuring security, and fixing crashes). You have the right to access, rectify, erase, restrict, or port your data, withdraw consent at any time without affecting prior lawful processing, and lodge a complaint with your local Data Protection Authority.
-        </p>
-        <h3>6.2 California Residents (CCPA / CPRA)</h3>
-        <p>
-          California residents have the right to know what personal information we collect, request deletion of personal information, correct inaccurate personal information, and receive equal service without discrimination for exercising privacy rights. We do not sell or share personal information for cross-context behavioral advertising. To exercise any right, submit a request via <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a>.
-        </p>
-
-        <h2>7. International Data Transfers &amp; Security</h2>
-        <p>
-          When you opt in to cloud AI processing, your encrypted request may be processed on servers located in the United States or other jurisdictions where our cloud and AI infrastructure providers operate. We use industry-standard TLS encryption in transit, Apple Keychain / iOS Data Protection at rest on-device, and minimal data payloads to safeguard your information.
-        </p>
-
-        <h2>8. Children&rsquo;s Privacy</h2>
-        <p>
-          DailyFate is not directed to children under <strong>13 years of age</strong> (or under <strong>16</strong> in the EEA/UK without verifiable parental consent). We do not knowingly collect personal information from children under these ages. If you believe a child has provided personal data through the Service, please report it via <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">https://github.com/dahdaw213/dailyfate-site/issues</a> so we can promptly remove it.
-        </p>
-
-        <h2>9. Changes to This Privacy Policy</h2>
-        <p>
-          We may update this Privacy Policy from time to time to reflect product improvements or legal requirements. If we make material changes, we will update the &ldquo;Last Updated&rdquo; date above and provide notice inside the app before the changes take effect.
-        </p>
-      </article>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrapper footer-inner">
-      <div>
-        <div class="brand" style="font-size: 1.05rem; margin-bottom: 10px;">DailyFate</div>
-        <p class="footer-disclaimer">
-          &copy; 2026 DailyFate. Questions about your privacy? Visit <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">our Support &amp; Privacy Portal</a>.
-        </p>
       </div>
-      <div class="footer-links" aria-label="Legal &amp; Support Links">
-        <a href="./index.html">Home</a>
-        <a href="./app/">Web Sanctuary</a>
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Service</a>
-        <a href="https://github.com/dahdaw213/dailyfate-site/issues" target="_blank" rel="noopener noreferrer">Contact Support</a>
+    </header>
+
+    <main class="legal-main">
+      <div class="container">
+        <article class="legal-card">
+          <h1 data-i18n="h1">Privacy Policy</h1>
+          <p class="legal-meta" data-i18n="meta">DailyFate Web v2.0 · Local-First Architecture · Updated December 2026</p>
+
+          <div class="legal-callout" data-i18n="callout">
+            Plain-language summary: DailyFate runs locally in your browser by default. We do not require an account, we do not run advertising or behavioral analytics trackers, and we do not sell your conversations or memories.
+          </div>
+
+          <h2 data-i18n="s1_t">1. Local-First Data Storage</h2>
+          <p data-i18n="s1_p">
+            Your display name, companion preferences, multi-role chat history, daily energy check-ins, Atomic Habits, Stoic Control Circle entries, reflection card rituals, and editable "About You" memories are stored directly on your device using browser IndexedDB and localStorage.
+          </p>
+
+          <h2 data-i18n="s2_t">2. Transparent &amp; Editable Memory</h2>
+          <p data-i18n="s2_p">
+            Whenever DailyFate extracts a helpful context item during chat, it appears transparently inside the "About You" panel with a clear source label ("AI extracted" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all conversations, memories, or app data from Settings.
+          </p>
+
+          <h2 data-i18n="s3_t">3. Optional Bring-Your-Own (BYO) Cloud API Key</h2>
+          <p data-i18n="s3_p">
+            Out of the box, DailyFate runs 100% locally using its built-in response engine with zero external API calls. If you voluntarily enter your own API key (OpenAI-compatible, OpenRouter, or Google Gemini) in Settings:
+          </p>
+          <ul>
+            <li data-i18n="s3_l1">Your key is saved only in your local browser storage and never transmitted to DailyFate servers.</li>
+            <li data-i18n="s3_l2">When you send a message while a cloud provider is active, your prompt and relevant context are sent directly from your browser to that provider under their privacy policy.</li>
+            <li data-i18n="s3_l3">You can switch back to "Built-in Local Free" or erase your stored key anytime in Settings.</li>
+          </ul>
+
+          <h2 data-i18n="s4_t">4. Zero Trackers &amp; Zero Forced Sign-Up</h2>
+          <p data-i18n="s4_p">
+            DailyFate Web embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. Static pages load cleanly from GitHub Pages with minimal self-contained assets.
+          </p>
+
+          <h2 data-i18n="s5_t">5. Safety &amp; Crisis Boundary</h2>
+          <p data-i18n="s5_p">
+            If a message mentions self-harm or immediate crisis, safety detection runs locally before any cloud call so you immediately receive grounded care and crisis helpline numbers (988 in the US; 400-161-9995 / 12320 in China).
+          </p>
+
+          <div class="legal-back-row">
+            <a class="btn btn-ghost btn-sm" href="./index.html" data-keep-lang data-i18n="back_home">← Back to Home</a>
+            <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
+            <a class="btn btn-ghost btn-sm" href="./terms.html" data-keep-lang data-i18n="view_terms">Terms &amp; AI Disclosure</a>
+          </div>
+        </article>
       </div>
-    </div>
-  </footer>
-</body>
+    </main>
+
+    <script>
+      (function () {
+        var STORAGE_KEY = 'dailyfate_v2_lang';
+        var copy = {
+          en: {
+            title: 'Privacy Policy — DailyFate',
+            open_app: 'Open App',
+            h1: 'Privacy Policy',
+            meta: 'DailyFate Web v2.0 · Local-First Architecture · Updated December 2026',
+            callout: 'Plain-language summary: DailyFate runs locally in your browser by default. We do not require an account, we do not run advertising or behavioral analytics trackers, and we do not sell your conversations or memories.',
+            s1_t: '1. Local-First Data Storage',
+            s1_p: 'Your display name, companion preferences, multi-role chat history, daily energy check-ins, Atomic Habits, Stoic Control Circle entries, reflection card rituals, and editable "About You" memories are stored directly on your device using browser IndexedDB and localStorage.',
+            s2_t: '2. Transparent & Editable Memory',
+            s2_p: 'Whenever DailyFate extracts a helpful context item during chat, it appears transparently inside the "About You" panel with a clear source label ("AI extracted" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all conversations, memories, or app data from Settings.',
+            s3_t: '3. Optional Bring-Your-Own (BYO) Cloud API Key',
+            s3_p: 'Out of the box, DailyFate runs 100% locally using its built-in response engine with zero external API calls. If you voluntarily enter your own API key (OpenAI-compatible, OpenRouter, or Google Gemini) in Settings:',
+            s3_l1: 'Your key is saved only in your local browser storage and never transmitted to DailyFate servers.',
+            s3_l2: 'When you send a message while a cloud provider is active, your prompt and relevant context are sent directly from your browser to that provider under their privacy policy.',
+            s3_l3: 'You can switch back to "Built-in Local Free" or erase your stored key anytime in Settings.',
+            s4_t: '4. Zero Trackers & Zero Forced Sign-Up',
+            s4_p: 'DailyFate Web embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. Static pages load cleanly from GitHub Pages with minimal self-contained assets.',
+            s5_t: '5. Safety & Crisis Boundary',
+            s5_p: 'If a message mentions self-harm or immediate crisis, safety detection runs locally before any cloud call so you immediately receive grounded care and crisis helpline numbers (988 in the US; 400-161-9995 / 12320 in China).',
+            back_home: '← Back to Home',
+            view_terms: 'Terms & AI Disclosure'
+          },
+          zh: {
+            title: '隐私政策 — DailyFate',
+            open_app: '打开应用',
+            h1: '隐私政策',
+            meta: 'DailyFate Web v2.0 · 本地优先架构 · 2026 年 12 月更新',
+            callout: '一句话总结：DailyFate 默认完全运行在你的浏览器本地。我们不强制注册账号，不植入广告或行为追踪脚本，也不出售或上传你的对话与个人记忆。',
+            s1_t: '1. 本地优先数据存储',
+            s1_p: '你的昵称、伙伴开关偏好、多角色群聊记录、每日状态打卡、原子习惯、斯多葛控制圈、翻牌留念以及「关于你」可编辑记忆，均仅保存在你的设备浏览器本地（IndexedDB 与 localStorage）。',
+            s2_t: '2. 透明且完全可控的记忆',
+            s2_p: '对话中自动提炼出的重要上下文都会透明显示在「关于你」面板中，并清晰标注来源（“AI 提取”或“手动添加”）。你可以随时编辑或删除任意单条记忆，也可以在设置中一键清空对话、记忆或全部本地数据。',
+            s3_t: '3. 可选自带云端 API Key（BYO Key）',
+            s3_p: '开箱即用状态下，DailyFate 完全使用内置本地引擎运行，不产生外部接口请求。如果你在设置中主动配置自己的 API Key（兼容 OpenAI / OpenRouter / Google Gemini）：',
+            s3_l1: '你的 API Key 仅保存在当前浏览器本地，绝不会发送到 DailyFate 服务器。',
+            s3_l2: '当你启用云端模式并发送消息时，请求将由浏览器直接发送至你选择的服务商，并受该服务商隐私条款约束。',
+            s3_l3: '你可以随时切回「内置本地免费模式」或清空已保存的密钥。',
+            s4_t: '4. 零追踪器与零强制登录',
+            s4_p: 'DailyFate Web 不包含第三方广告像素、录屏分析脚本或跨站追踪 Cookie，所有页面资源均以轻量化方式静态加载。',
+            s5_t: '5. 安全与危机边界保护',
+            s5_p: '当输入内容涉及自伤或紧急危机信号时，本地安全守卫会在任何云端调用之前优先触发，立即提供沉稳关怀及专业危机援助热线（中国大陆 400-161-9995 / 12320；美国 988）。',
+            back_home: '← 返回首页',
+            view_terms: '使用条款与 AI 声明'
+          }
+        };
+
+        function resolveLang() {
+          var q = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+          if (q === 'en' || q === 'zh') return q;
+          try {
+            var s = localStorage.getItem(STORAGE_KEY);
+            if (s === 'en' || s === 'zh') return s;
+          } catch (e) {}
+          return (navigator.language || 'en').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        }
+
+        function applyLang(lang) {
+          var dict = copy[lang] || copy.en;
+          document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+          document.title = dict.title;
+          try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var k = el.getAttribute('data-i18n');
+            if (dict[k]) el.textContent = dict[k];
+          });
+          document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-set-lang') === lang);
+          });
+          document.querySelectorAll('a[data-keep-lang]').forEach(function (a) {
+            var raw = a.getAttribute('data-base-href') || a.getAttribute('href');
+            a.setAttribute('data-base-href', raw);
+            a.setAttribute('href', raw.split('?')[0] + '?lang=' + lang);
+          });
+        }
+
+        document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            applyLang(b.getAttribute('data-set-lang'));
+          });
+        });
+
+        applyLang(resolveLang());
+      })();
+    </script>
+  </body>
 </html>
