@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="warm-paper">
+<html lang="en" data-theme="morning-light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Terms &amp; AI Disclosure — DailyFate</title>
-    <meta name="theme-color" content="#f5f4ed" />
+    <meta name="theme-color" content="#FAFBFC" />
     <link rel="icon" type="image/svg+xml" href="./app/assets/icon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -13,9 +13,21 @@
       <div class="container header-inner">
         <a class="brand" href="./index.html" data-keep-lang>
           <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <rect width="40" height="40" rx="11" fill="#faf0ea" stroke="#f0d5c8" />
-            <circle cx="20" cy="18" r="7" fill="#c96442" />
-            <path d="M11 30.5 C16 26.8, 24 26.8, 29 30.5" stroke="#6b7b3c" stroke-width="2" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="termSky" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#DFEEFF" />
+                <stop offset="52%" stop-color="#FFF8F0" />
+                <stop offset="100%" stop-color="#FFE8DC" />
+              </linearGradient>
+              <linearGradient id="termSun" x1="14" y1="12" x2="26" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F58C62" />
+                <stop offset="100%" stop-color="#E8633E" />
+              </linearGradient>
+            </defs>
+            <rect width="40" height="40" rx="11" fill="url(#termSky)" />
+            <circle cx="20" cy="18" r="8.5" fill="#FFFFFF" fill-opacity="0.68" />
+            <circle cx="20" cy="18" r="5.5" fill="url(#termSun)" />
+            <path d="M9.5 27.5 C14.5 24.4, 25.5 24.4, 30.5 27.5" stroke="#1E7A66" stroke-width="1.9" stroke-linecap="round" />
           </svg>
           <span>DailyFate</span>
         </a>
@@ -24,7 +36,7 @@
             <button type="button" class="lang-btn" data-set-lang="en">EN</button>
             <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
           </div>
-          <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
+          <a class="btn btn-ink btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
         </div>
       </div>
     </header>
@@ -33,15 +45,15 @@
       <div class="container">
         <article class="legal-card">
           <h1 data-i18n="h1">Terms of Use &amp; AI Disclosure</h1>
-          <p class="legal-meta" data-i18n="meta">DailyFate Web v2.0 · Updated December 2026</p>
+          <p class="legal-meta" data-i18n="meta">DailyFate · Updated December 2026</p>
 
           <div class="legal-callout" data-i18n="callout">
-            AI Transparency: Sunny, Claire, Luma, and optional Sage are AI companion personas designed for encouragement, practical habit building, and calm self-reflection. They are not human therapists, doctors, clergy, or fortune-tellers.
+            AI Transparency: Sunny, Claire, Luma, and optional Sage are AI companions created for encouragement, gentle habit building, and calm self-reflection. They are not human therapists, doctors, clergy, or fortune-tellers.
           </div>
 
           <h2 data-i18n="s1_t">1. Not Medical, Clinical, Financial, or Legal Advice</h2>
           <p data-i18n="s1_p">
-            DailyFate offers positive psychology frameworks (Growth Mindset, Atomic Habits, Stoicism, and PERMA reflection) for everyday personal growth. It is not a substitute for licensed healthcare, medical diagnosis, medication advice, psychiatric care, or legal/financial counsel.
+            DailyFate offers positive psychology practices (Growth Mindset, Atomic Habits, Stoicism, and PERMA reflection) for everyday personal well-being. It is not a substitute for licensed healthcare, medical diagnosis, medication advice, psychiatric care, or legal/financial counsel.
           </p>
 
           <h2 data-i18n="s2_t">2. Emergency &amp; Crisis Resources</h2>
@@ -54,19 +66,19 @@
             <li data-i18n="s2_l3">International: Visit findahelpline.com for free confidential support in your country.</li>
           </ul>
 
-          <h2 data-i18n="s3_t">3. Symbolic Reflection Cards &amp; Optional Philosophy</h2>
+          <h2 data-i18n="s3_t">3. Watercolor Reflection Cards &amp; Optional Philosophy</h2>
           <p data-i18n="s3_p">
-            Warm-paper reflection cards and optional philosophy/faith perspectives (off by default unless enabled by you) are intended solely as creative self-reflection prompts and never claim to predict future events.
+            Watercolor reflection cards and optional philosophy/faith perspectives (off by default unless enabled by you) are intended solely as creative self-reflection prompts and never claim to predict future events.
           </p>
 
-          <h2 data-i18n="s4_t">4. Your Responsibility for Local Data &amp; BYO Keys</h2>
+          <h2 data-i18n="s4_t">4. Local Data &amp; Optional Personal Keys</h2>
           <p data-i18n="s4_p">
-            Because data stays on your device, clearing your browser cache or using private browsing may erase local history. If you enter an optional third-party API key, you are responsible for managing your provider's usage limits and billing.
+            Because data stays on your device, clearing your browser storage or using private browsing may erase local history. If you enter an optional third-party AI key, you are responsible for managing your provider's usage limits and billing.
           </p>
 
           <div class="legal-back-row">
             <a class="btn btn-ghost btn-sm" href="./index.html" data-keep-lang data-i18n="back_home">← Back to Home</a>
-            <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
+            <a class="btn btn-coral btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
             <a class="btn btn-ghost btn-sm" href="./privacy.html" data-keep-lang data-i18n="view_privacy">Privacy Policy</a>
           </div>
         </article>
@@ -81,41 +93,41 @@
             title: 'Terms & AI Disclosure — DailyFate',
             open_app: 'Open App',
             h1: 'Terms of Use & AI Disclosure',
-            meta: 'DailyFate Web v2.0 · Updated December 2026',
-            callout: 'AI Transparency: Sunny, Claire, Luma, and optional Sage are AI companion personas designed for encouragement, practical habit building, and calm self-reflection. They are not human therapists, doctors, clergy, or fortune-tellers.',
+            meta: 'DailyFate · Updated December 2026',
+            callout: 'AI Transparency: Sunny, Claire, Luma, and optional Sage are AI companions created for encouragement, gentle habit building, and calm self-reflection. They are not human therapists, doctors, clergy, or fortune-tellers.',
             s1_t: '1. Not Medical, Clinical, Financial, or Legal Advice',
-            s1_p: 'DailyFate offers positive psychology frameworks (Growth Mindset, Atomic Habits, Stoicism, and PERMA reflection) for everyday personal growth. It is not a substitute for licensed healthcare, medical diagnosis, medication advice, psychiatric care, or legal/financial counsel.',
+            s1_p: 'DailyFate offers positive psychology practices (Growth Mindset, Atomic Habits, Stoicism, and PERMA reflection) for everyday personal well-being. It is not a substitute for licensed healthcare, medical diagnosis, medication advice, psychiatric care, or legal/financial counsel.',
             s2_t: '2. Emergency & Crisis Resources',
             s2_p: 'If you or someone you know is experiencing a mental health emergency, thoughts of self-harm, or urgent physical symptoms, please contact local emergency services immediately:',
             s2_l1: 'United States & Canada: Call or text 988 (Suicide & Crisis Lifeline, free and confidential, 24/7).',
             s2_l2: 'China Mainland: 400-161-9995 (Hope 24-Hour Crisis Line) or 12320 / local emergency 110 & 120.',
             s2_l3: 'International: Visit findahelpline.com for free confidential support in your country.',
-            s3_t: '3. Symbolic Reflection Cards & Optional Philosophy',
-            s3_p: 'Warm-paper reflection cards and optional philosophy/faith perspectives (off by default unless enabled by you) are intended solely as creative self-reflection prompts and never claim to predict future events.',
-            s4_t: '4. Your Responsibility for Local Data & BYO Keys',
-            s4_p: 'Because data stays on your device, clearing your browser cache or using private browsing may erase local history. If you enter an optional third-party API key, you are responsible for managing your provider\'s usage limits and billing.',
+            s3_t: '3. Watercolor Reflection Cards & Optional Philosophy',
+            s3_p: 'Watercolor reflection cards and optional philosophy/faith perspectives (off by default unless enabled by you) are intended solely as creative self-reflection prompts and never claim to predict future events.',
+            s4_t: '4. Local Data & Optional Personal Keys',
+            s4_p: 'Because data stays on your device, clearing your browser storage or using private browsing may erase local history. If you enter an optional third-party AI key, you are responsible for managing your provider\'s usage limits and billing.',
             back_home: '← Back to Home',
             view_privacy: 'Privacy Policy'
           },
           zh: {
             title: '使用条款与 AI 声明 — DailyFate',
-            open_app: '打开应用',
+            open_app: '进入空间',
             h1: '使用条款与 AI 透明声明',
-            meta: 'DailyFate Web v2.0 · 2026 年 12 月更新',
+            meta: 'DailyFate · 2026 年 12 月更新',
             callout: 'AI 透明声明：暖阳、清明、星禾以及可选的闻道均为 AI 陪伴角色，旨在提供日常鼓励、微小习惯支持与温和自我反思。它们不是人类心理治疗师、执业医生、神职人员或算命占卜工具。',
             s1_t: '1. 非医疗、诊疗、财务或法律建议',
-            s1_p: 'DailyFate 基于积极心理学与心力成长框架（成长型思维、原子习惯、斯多葛智慧与 PERMA）提供日常支持，不能替代执业医疗诊断、药物调整、临床心理治疗或专业财务/法律建议。',
+            s1_p: 'DailyFate 基于积极心理学与心力成长方法（成长型思维、原子习惯、斯多葛智慧与 PERMA）提供日常支持，不能替代执业医疗诊断、药物调整、临床心理治疗或专业财务/法律建议。',
             s2_t: '2. 紧急心理危机援助资源',
             s2_p: '如果你或身边的人正在经历严重情绪危机、自伤念头或紧急身体不适，请立即联系当地急救或专业热线：',
             s2_l1: '中国大陆：希望 24 热线 400-161-9995 / 心理援助热线 12320 / 急救 120 或 110。',
             s2_l2: '美国与加拿大：拨打或发送短信至 988（免费保密、24 小时生命危机热线）。',
             s2_l3: '其他国家与地区：请访问 findahelpline.com 查询当地免费保密援助热线。',
-            s3_t: '3. 象征翻牌与可选哲学智慧说明',
-            s3_p: '暖纸三卡翻牌以及默认关闭、按需开启的人文与信仰视角，仅作为激发自我觉察与积极意图的轻盈反思工具，不构成对未来事件的预测。',
-            s4_t: '4. 本地数据与自带密钥责任',
-            s4_p: '由于所有数据默认保存在本地浏览器中，清理浏览器缓存或使用无痕模式可能导致记录丢失。若你主动填写第三方 API Key，请自行妥善管理服务商额度与账单。',
+            s3_t: '3. 水彩灵感卡与可选哲学智慧说明',
+            s3_p: '水彩三卡翻牌以及默认关闭、按需开启的人文与信仰视角，仅作为激发自我觉察与积极意图的轻盈反思工具，不构成对未来事件的预测。',
+            s4_t: '4. 本地数据与可选个人密钥责任',
+            s4_p: '由于所有数据默认保存在你的设备本地，清理浏览器缓存或使用无痕模式可能导致记录丢失。若你主动填写第三方 AI 密钥，请自行妥善管理服务商额度与账单。',
             back_home: '← 返回首页',
-            view_privacy: '隐私政策'
+            view_privacy: '隐私说明'
           }
         };
 

@@ -1,13 +1,13 @@
 {
-  "name": "DailyFate — Warm Paper Mental Strength & AI Circle",
+  "name": "DailyFate — Morning Light Companion & Mental Strength",
   "short_name": "DailyFate",
-  "description": "A sunlit daily space for mental strength, warm multi-role AI company, editable memory, and light reflection rituals.",
+  "description": "A luminous morning-light space for mental strength, four watercolor AI companions, transparent memory, and collectible art cards.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f5f4ed",
-  "theme_color": "#f5f4ed",
+  "background_color": "#FAFBFC",
+  "theme_color": "#FAFBFC",
   "icons": [
     {
       "src": "./assets/icon.svg",

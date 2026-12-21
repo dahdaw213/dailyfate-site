@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-theme="warm-paper">
+<html lang="en" data-theme="morning-light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — DailyFate</title>
-    <meta name="theme-color" content="#f5f4ed" />
+    <meta name="theme-color" content="#FAFBFC" />
     <link rel="icon" type="image/svg+xml" href="./app/assets/icon.svg" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -13,9 +13,21 @@
       <div class="container header-inner">
         <a class="brand" href="./index.html" data-keep-lang>
           <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <rect width="40" height="40" rx="11" fill="#faf0ea" stroke="#f0d5c8" />
-            <circle cx="20" cy="18" r="7" fill="#c96442" />
-            <path d="M11 30.5 C16 26.8, 24 26.8, 29 30.5" stroke="#6b7b3c" stroke-width="2" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="privSky" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#DFEEFF" />
+                <stop offset="52%" stop-color="#FFF8F0" />
+                <stop offset="100%" stop-color="#FFE8DC" />
+              </linearGradient>
+              <linearGradient id="privSun" x1="14" y1="12" x2="26" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#F58C62" />
+                <stop offset="100%" stop-color="#E8633E" />
+              </linearGradient>
+            </defs>
+            <rect width="40" height="40" rx="11" fill="url(#privSky)" />
+            <circle cx="20" cy="18" r="8.5" fill="#FFFFFF" fill-opacity="0.68" />
+            <circle cx="20" cy="18" r="5.5" fill="url(#privSun)" />
+            <path d="M9.5 27.5 C14.5 24.4, 25.5 24.4, 30.5 27.5" stroke="#1E7A66" stroke-width="1.9" stroke-linecap="round" />
           </svg>
           <span>DailyFate</span>
         </a>
@@ -24,7 +36,7 @@
             <button type="button" class="lang-btn" data-set-lang="en">EN</button>
             <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
           </div>
-          <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
+          <a class="btn btn-ink btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
         </div>
       </div>
     </header>
@@ -33,45 +45,45 @@
       <div class="container">
         <article class="legal-card">
           <h1 data-i18n="h1">Privacy Policy</h1>
-          <p class="legal-meta" data-i18n="meta">DailyFate Web v2.0 · Local-First Architecture · Updated December 2026</p>
+          <p class="legal-meta" data-i18n="meta">DailyFate · Local-First Privacy · Updated December 2026</p>
 
           <div class="legal-callout" data-i18n="callout">
-            Plain-language summary: DailyFate runs locally in your browser by default. We do not require an account, we do not run advertising or behavioral analytics trackers, and we do not sell your conversations or memories.
+            Plain-language summary: DailyFate runs privately on your device by default. We do not require an account, we do not run advertising or behavioral trackers, and we never sell your conversations or memories.
           </div>
 
-          <h2 data-i18n="s1_t">1. Local-First Data Storage</h2>
+          <h2 data-i18n="s1_t">1. On-Device Data Storage</h2>
           <p data-i18n="s1_p">
-            Your display name, companion preferences, multi-role chat history, daily energy check-ins, Atomic Habits, Stoic Control Circle entries, reflection card rituals, and editable "About You" memories are stored directly on your device using browser IndexedDB and localStorage.
+            Your display name, companion preferences, conversations, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, and editable "About You" memories are stored directly on your device in your browser.
           </p>
 
           <h2 data-i18n="s2_t">2. Transparent &amp; Editable Memory</h2>
           <p data-i18n="s2_p">
-            Whenever DailyFate extracts a helpful context item during chat, it appears transparently inside the "About You" panel with a clear source label ("AI extracted" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all conversations, memories, or app data from Settings.
+            Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all data from Settings.
           </p>
 
-          <h2 data-i18n="s3_t">3. Optional Bring-Your-Own (BYO) Cloud API Key</h2>
+          <h2 data-i18n="s3_t">3. Optional Personal AI Key</h2>
           <p data-i18n="s3_p">
-            Out of the box, DailyFate runs 100% locally using its built-in response engine with zero external API calls. If you voluntarily enter your own API key (OpenAI-compatible, OpenRouter, or Google Gemini) in Settings:
+            Out of the box, DailyFate runs 100% locally with zero external API calls. If you voluntarily enter your own third-party AI key in Settings:
           </p>
           <ul>
-            <li data-i18n="s3_l1">Your key is saved only in your local browser storage and never transmitted to DailyFate servers.</li>
-            <li data-i18n="s3_l2">When you send a message while a cloud provider is active, your prompt and relevant context are sent directly from your browser to that provider under their privacy policy.</li>
-            <li data-i18n="s3_l3">You can switch back to "Built-in Local Free" or erase your stored key anytime in Settings.</li>
+            <li data-i18n="s3_l1">Your key stays only on your device and is never sent to DailyFate servers.</li>
+            <li data-i18n="s3_l2">When a cloud provider is active, messages go directly from your browser to that provider under their privacy policy.</li>
+            <li data-i18n="s3_l3">You can switch back to the built-in local mode or erase your key anytime in Settings.</li>
           </ul>
 
           <h2 data-i18n="s4_t">4. Zero Trackers &amp; Zero Forced Sign-Up</h2>
           <p data-i18n="s4_p">
-            DailyFate Web embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. Static pages load cleanly from GitHub Pages with minimal self-contained assets.
+            DailyFate embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies.
           </p>
 
           <h2 data-i18n="s5_t">5. Safety &amp; Crisis Boundary</h2>
           <p data-i18n="s5_p">
-            If a message mentions self-harm or immediate crisis, safety detection runs locally before any cloud call so you immediately receive grounded care and crisis helpline numbers (988 in the US; 400-161-9995 / 12320 in China).
+            If a message mentions self-harm or immediate crisis, safety support triggers locally right away so you immediately see grounded care and helpline numbers (988 in the US; 400-161-9995 / 12320 in China).
           </p>
 
           <div class="legal-back-row">
             <a class="btn btn-ghost btn-sm" href="./index.html" data-keep-lang data-i18n="back_home">← Back to Home</a>
-            <a class="btn btn-primary btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
+            <a class="btn btn-coral btn-sm" href="./app/" data-keep-lang data-i18n="open_app">Open App</a>
             <a class="btn btn-ghost btn-sm" href="./terms.html" data-keep-lang data-i18n="view_terms">Terms &amp; AI Disclosure</a>
           </div>
         </article>
@@ -86,43 +98,43 @@
             title: 'Privacy Policy — DailyFate',
             open_app: 'Open App',
             h1: 'Privacy Policy',
-            meta: 'DailyFate Web v2.0 · Local-First Architecture · Updated December 2026',
-            callout: 'Plain-language summary: DailyFate runs locally in your browser by default. We do not require an account, we do not run advertising or behavioral analytics trackers, and we do not sell your conversations or memories.',
-            s1_t: '1. Local-First Data Storage',
-            s1_p: 'Your display name, companion preferences, multi-role chat history, daily energy check-ins, Atomic Habits, Stoic Control Circle entries, reflection card rituals, and editable "About You" memories are stored directly on your device using browser IndexedDB and localStorage.',
+            meta: 'DailyFate · Local-First Privacy · Updated December 2026',
+            callout: 'Plain-language summary: DailyFate runs privately on your device by default. We do not require an account, we do not run advertising or behavioral trackers, and we never sell your conversations or memories.',
+            s1_t: '1. On-Device Data Storage',
+            s1_p: 'Your display name, companion preferences, conversations, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, and editable "About You" memories are stored directly on your device in your browser.',
             s2_t: '2. Transparent & Editable Memory',
-            s2_p: 'Whenever DailyFate extracts a helpful context item during chat, it appears transparently inside the "About You" panel with a clear source label ("AI extracted" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all conversations, memories, or app data from Settings.',
-            s3_t: '3. Optional Bring-Your-Own (BYO) Cloud API Key',
-            s3_p: 'Out of the box, DailyFate runs 100% locally using its built-in response engine with zero external API calls. If you voluntarily enter your own API key (OpenAI-compatible, OpenRouter, or Google Gemini) in Settings:',
-            s3_l1: 'Your key is saved only in your local browser storage and never transmitted to DailyFate servers.',
-            s3_l2: 'When you send a message while a cloud provider is active, your prompt and relevant context are sent directly from your browser to that provider under their privacy policy.',
-            s3_l3: 'You can switch back to "Built-in Local Free" or erase your stored key anytime in Settings.',
+            s2_p: 'Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all data from Settings.',
+            s3_t: '3. Optional Personal AI Key',
+            s3_p: 'Out of the box, DailyFate runs 100% locally with zero external API calls. If you voluntarily enter your own third-party AI key in Settings:',
+            s3_l1: 'Your key stays only on your device and is never sent to DailyFate servers.',
+            s3_l2: 'When a cloud provider is active, messages go directly from your browser to that provider under their privacy policy.',
+            s3_l3: 'You can switch back to the built-in local mode or erase your key anytime in Settings.',
             s4_t: '4. Zero Trackers & Zero Forced Sign-Up',
-            s4_p: 'DailyFate Web embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. Static pages load cleanly from GitHub Pages with minimal self-contained assets.',
+            s4_p: 'DailyFate embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies.',
             s5_t: '5. Safety & Crisis Boundary',
-            s5_p: 'If a message mentions self-harm or immediate crisis, safety detection runs locally before any cloud call so you immediately receive grounded care and crisis helpline numbers (988 in the US; 400-161-9995 / 12320 in China).',
+            s5_p: 'If a message mentions self-harm or immediate crisis, safety support triggers locally right away so you immediately see grounded care and helpline numbers (988 in the US; 400-161-9995 / 12320 in China).',
             back_home: '← Back to Home',
             view_terms: 'Terms & AI Disclosure'
           },
           zh: {
-            title: '隐私政策 — DailyFate',
-            open_app: '打开应用',
-            h1: '隐私政策',
-            meta: 'DailyFate Web v2.0 · 本地优先架构 · 2026 年 12 月更新',
-            callout: '一句话总结：DailyFate 默认完全运行在你的浏览器本地。我们不强制注册账号，不植入广告或行为追踪脚本，也不出售或上传你的对话与个人记忆。',
-            s1_t: '1. 本地优先数据存储',
-            s1_p: '你的昵称、伙伴开关偏好、多角色群聊记录、每日状态打卡、原子习惯、斯多葛控制圈、翻牌留念以及「关于你」可编辑记忆，均仅保存在你的设备浏览器本地（IndexedDB 与 localStorage）。',
+            title: '隐私说明 — DailyFate',
+            open_app: '进入空间',
+            h1: '隐私说明',
+            meta: 'DailyFate · 本地优先隐私保护 · 2026 年 12 月更新',
+            callout: '一句话总结：DailyFate 默认完全运行在你的设备本地。我们不强制注册账号，不植入广告或行为追踪脚本，也绝不出售或上传你的对话与个人记忆。',
+            s1_t: '1. 设备本地存储',
+            s1_p: '你的昵称、伙伴偏好、对话记录、每日能量打卡、微习惯、斯多葛控制圈、水彩翻牌留念以及「关于你」可编辑记忆，均仅保存在你当前设备的浏览器本地。',
             s2_t: '2. 透明且完全可控的记忆',
-            s2_p: '对话中自动提炼出的重要上下文都会透明显示在「关于你」面板中，并清晰标注来源（“AI 提取”或“手动添加”）。你可以随时编辑或删除任意单条记忆，也可以在设置中一键清空对话、记忆或全部本地数据。',
-            s3_t: '3. 可选自带云端 API Key（BYO Key）',
-            s3_p: '开箱即用状态下，DailyFate 完全使用内置本地引擎运行，不产生外部接口请求。如果你在设置中主动配置自己的 API Key（兼容 OpenAI / OpenRouter / Google Gemini）：',
-            s3_l1: '你的 API Key 仅保存在当前浏览器本地，绝不会发送到 DailyFate 服务器。',
-            s3_l2: '当你启用云端模式并发送消息时，请求将由浏览器直接发送至你选择的服务商，并受该服务商隐私条款约束。',
-            s3_l3: '你可以随时切回「内置本地免费模式」或清空已保存的密钥。',
+            s2_p: '对话中记住的重要上下文都会透明展示在「关于你」面板中，并标注来源（“AI 记住”或“你补充的”）。你可以随时编辑或删除任意单条记忆，也可在设置中一键清空全部数据。',
+            s3_t: '3. 可选个人云端密钥',
+            s3_p: '开箱即用状态下，DailyFate 完全使用内置本地引擎运行，不产生外部接口请求。如果你主动在设置中填写第三方 AI 密钥：',
+            s3_l1: '密钥仅保存在当前设备本地，绝不会发送到 DailyFate 服务器。',
+            s3_l2: '启用云端模式时，消息会由浏览器直接发送至你选择的服务商，并受该服务商隐私条款约束。',
+            s3_l3: '你可以随时切回内置本地免费模式或清空已保存的密钥。',
             s4_t: '4. 零追踪器与零强制登录',
-            s4_p: 'DailyFate Web 不包含第三方广告像素、录屏分析脚本或跨站追踪 Cookie，所有页面资源均以轻量化方式静态加载。',
+            s4_p: 'DailyFate 不包含第三方广告像素、录屏分析脚本或跨站追踪 Cookie。',
             s5_t: '5. 安全与危机边界保护',
-            s5_p: '当输入内容涉及自伤或紧急危机信号时，本地安全守卫会在任何云端调用之前优先触发，立即提供沉稳关怀及专业危机援助热线（中国大陆 400-161-9995 / 12320；美国 988）。',
+            s5_p: '当输入涉及自伤或紧急危机信号时，本地安全守卫会立即触发，提供沉稳关怀与专业危机援助热线（中国大陆 400-161-9995 / 12320；美国 988）。',
             back_home: '← 返回首页',
             view_terms: '使用条款与 AI 声明'
           }
