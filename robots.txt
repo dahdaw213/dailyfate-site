@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dahdaw213.github.io/dailyfate-site/sitemap.xml
