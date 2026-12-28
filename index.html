@@ -98,7 +98,7 @@
             <button type="button" class="lang-btn" data-set-lang="en">EN</button>
             <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
           </div>
-          <a class="btn btn-ink btn-sm" href="./app/" data-keep-lang data-i18n="header_open">Open App</a>
+          <a class="btn btn-ink btn-sm" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="header_open">Open App</a>
         </div>
       </div>
     </header>
@@ -122,7 +122,7 @@
             </p>
 
             <div class="hero-cta-row">
-              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-i18n="hero_cta_primary">
+              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="hero_cta_primary">
                 Open DailyFate →
               </a>
               <a class="btn btn-ghost btn-lg" href="#companions" data-i18n="hero_cta_secondary">
@@ -399,7 +399,7 @@
                   <li data-i18n="pr_free_f4">Weekly Sunlit Growth Letter &amp; Day 1 of all 7-Day Journeys</li>
                 </ul>
               </div>
-              <a class="btn btn-ghost pricing-cta" href="./app/" data-keep-lang data-i18n="pr_free_cta">
+              <a class="btn btn-ghost pricing-cta" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="pr_free_cta">
                 Start Free Now →
               </a>
             </article>
@@ -425,7 +425,7 @@
                   <li data-i18n="pr_found_f4">Instant offline Founding Pass code activation — zero subscription</li>
                 </ul>
               </div>
-              <a class="btn btn-coral pricing-cta" href="./app/?upgrade=founding" data-keep-lang data-i18n="pr_found_cta">
+              <a class="btn btn-coral pricing-cta" href="./app/?upgrade=founding" data-keep-lang data-track-metric="df31_live_click_founding_19" data-i18n="pr_found_cta">
                 Claim Founding Pass →
               </a>
             </article>
@@ -451,7 +451,7 @@
                   <li data-i18n="pr_plus_f4">Upcoming Managed Cloud AI Companion allowance</li>
                 </ul>
               </div>
-              <a class="btn btn-ink pricing-cta" href="./app/?upgrade=plus" data-keep-lang data-i18n="pr_plus_cta">
+              <a class="btn btn-ink pricing-cta" href="./app/?upgrade=plus" data-keep-lang data-track-metric="df31_live_click_plus_499" data-i18n="pr_plus_cta">
                 Explore DailyFate Plus →
               </a>
             </article>
@@ -471,7 +471,7 @@
               <p data-i18n="closing_p">
                 Step into your sunlit space in seconds — free to start, private by design, and gentle on your attention.
               </p>
-              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-i18n="closing_cta">
+              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="closing_cta">
                 Open DailyFate →
               </a>
             </div>
@@ -487,7 +487,7 @@
             <strong>DailyFate</strong> · <span data-i18n="footer_tag">Your luminous daily companion space</span>
           </div>
           <div class="footer-links">
-            <a href="./app/" data-keep-lang data-i18n="footer_app">Open App</a>
+            <a href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="footer_app">Open App</a>
             <a href="./privacy.html" data-keep-lang data-i18n="footer_privacy">Privacy</a>
             <a href="./terms.html" data-keep-lang data-i18n="footer_terms">Terms</a>
           </div>
@@ -990,7 +990,35 @@
           });
         });
 
+        function trackMetric(key, oncePerSession) {
+          if (!key || window.location.hostname !== 'dahdaw213.github.io') return;
+          if (typeof navigator !== 'undefined' && navigator.webdriver) return;
+          if (typeof fetch !== 'function') return;
+          if (oncePerSession) {
+            var sKey = 'df31_m_' + key;
+            try {
+              if (sessionStorage.getItem(sKey)) return;
+              sessionStorage.setItem(sKey, '1');
+            } catch (e) {}
+          }
+          try {
+            fetch('https://countapi.mileshilliard.com/api/v1/hit/' + encodeURIComponent(key), {
+              method: 'GET',
+              mode: 'cors',
+              credentials: 'omit',
+              keepalive: true
+            }).catch(function () {});
+          } catch (e) {}
+        }
+
+        document.querySelectorAll('[data-track-metric]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            trackMetric(el.getAttribute('data-track-metric'), false);
+          });
+        });
+
         applyLang(resolveLang());
+        trackMetric('df31_live_visit_landing', true);
       })();
     </script>
   </body>
