@@ -39,6 +39,13 @@
 - **7-Day Morning Light Guided Journeys** — 3 structured programs (21 guided sessions) with Day 1 of every journey free forever.
 - **Transparent Editable Memory ("About You")** — Every remembered preference or insight is clearly labeled and editable or deletable in one tap.
 
+### Free Instant Tools
+- [Free Daily 3-Card Reflection & Tarot Draw (No Sign-Up)](https://dahdaw213.github.io/dailyfate-site/daily-tarot-no-signup.html)
+- [60-Second Calm Reset for Pre-Meeting Anxiety (Free & Private)](https://dahdaw213.github.io/dailyfate-site/60-second-anxiety-reset.html)
+- [Free Stoic Control Circle & Morning Reflection Tool](https://dahdaw213.github.io/dailyfate-site/stoic-morning-reflection.html)
+- [Free Daily I Ching Hexagram & Rune Draw (No Login)](https://dahdaw213.github.io/dailyfate-site/daily-rune-iching-draw.html)
+- [Free 2-Minute Atomic Habits & Identity Votes Tracker (No Account)](https://dahdaw213.github.io/dailyfate-site/2-minute-atomic-habits-tracker.html)
+
 ### Local-First Privacy
 - **100% On-Device Personal Data** — Conversations, reflections, habits, memories, and any optional personal AI key stay strictly on your device and are never transmitted to DailyFate servers.
 - **Zero Forced Sign-Up & Zero Ad Trackers** — No accounts required, no ad pixels, no session replay, and no cross-site tracking cookies.

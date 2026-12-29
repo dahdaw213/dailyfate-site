@@ -1399,3 +1399,495 @@ a {
     padding: 28px 22px;
   }
 }
+
+/* Understated Footer Tools Row (Homepage) */
+.footer-tools-row {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 12.5px;
+  color: var(--text-tertiary);
+}
+
+.footer-tools-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.footer-tools-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.footer-tools-links a {
+  color: var(--text-secondary);
+  transition: color 160ms ease;
+}
+
+.footer-tools-links a:hover {
+  color: var(--color-primary);
+}
+
+.footer-tools-sep {
+  color: var(--text-muted);
+  user-select: none;
+}
+
+/* Shared Long-Tail SEO Tool Landing Page Utilities (.seo-page) */
+.seo-page .seo-hero {
+  background: var(--morning-sky-mesh);
+  padding: 56px 0 72px;
+  border-bottom: 1px solid var(--border-light);
+  overflow: hidden;
+}
+
+.seo-page .seo-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.seo-page .seo-hero h1 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 50px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  text-wrap: balance;
+}
+
+.seo-page .seo-hero-sub {
+  margin: 18px 0 0;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 540px;
+}
+
+.seo-page .seo-cta-group {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.seo-page .seo-cta-primary {
+  white-space: normal;
+  text-align: center;
+}
+
+.seo-page .seo-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-primary);
+  padding: 4px 2px;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.seo-page .seo-cta-secondary:hover {
+  color: var(--color-primary-hover);
+  transform: translateX(2px);
+}
+
+.seo-page .seo-trust-line {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-xs);
+  max-width: 100%;
+}
+
+.seo-page .seo-trust-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--role-psychology);
+  flex-shrink: 0;
+}
+
+/* Watercolor Showcase Stage */
+.seo-page .seo-art-stage {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 22px;
+  box-shadow: var(--shadow-lg);
+}
+
+.seo-page .seo-art-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: center;
+}
+
+.seo-page .seo-art-duo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 16px;
+  align-items: center;
+}
+
+.seo-page .seo-art-collage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.seo-page .seo-art-stack {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+}
+
+.seo-page .seo-art-card {
+  margin: 0;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 6px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.seo-page .seo-art-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 15px;
+}
+
+.seo-page .seo-art-collage > .seo-art-card img {
+  flex: 1;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.seo-page .seo-art-stack .seo-art-card img {
+  aspect-ratio: 4 / 3;
+}
+
+.seo-page .seo-art-duo .seo-art-card.portrait img {
+  aspect-ratio: 4 / 5;
+}
+
+.seo-page .seo-art-caption {
+  margin-top: 8px;
+  padding: 0 6px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.seo-page .seo-art-triptych .seo-art-card:nth-child(2) {
+  transform: translateY(-10px);
+}
+
+/* Editorial Content Sections */
+.seo-page .seo-section {
+  padding: 68px 0;
+}
+
+.seo-page .seo-section-white {
+  background: #ffffff;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.seo-page .seo-steps-grid,
+.seo-page .seo-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.seo-page .seo-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.seo-page .seo-section-white .seo-card {
+  background: var(--surface-bg);
+}
+
+.seo-page .seo-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.seo-page .seo-pillar-pill {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.seo-page .seo-pillar-pill.mint {
+  background: var(--role-psychology-bg);
+  color: var(--role-psychology-text);
+  border: 1px solid var(--role-psychology-border);
+}
+
+.seo-page .seo-pillar-pill.sky {
+  background: var(--role-inspiration-bg);
+  color: var(--role-inspiration-text);
+  border: 1px solid var(--role-inspiration-border);
+}
+
+.seo-page .seo-pillar-pill.coral {
+  background: var(--role-companion-bg);
+  color: var(--role-companion-text);
+  border: 1px solid var(--role-companion-border);
+}
+
+.seo-page .seo-card h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.018em;
+  color: var(--text-primary);
+}
+
+.seo-page .seo-card p {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* FAQ Accordion */
+.seo-page .seo-faq-list {
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.seo-page .seo-faq-item {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+}
+
+.seo-page .seo-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.seo-page .seo-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.seo-page .seo-faq-item summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-primary);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.seo-page .seo-faq-item[open] summary::after {
+  content: "−";
+}
+
+.seo-page .seo-faq-answer {
+  padding: 0 24px 20px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+
+/* Cross-Link Strip */
+.seo-page .seo-tools-strip {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 26px;
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.seo-page .seo-tools-strip h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.seo-page .seo-tools-strip p {
+  margin: 6px 0 18px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.seo-page .seo-tools-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.seo-page .seo-tool-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: var(--surface-bg);
+  border: 1px solid var(--border-default);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.seo-page .seo-tool-pill:hover {
+  background: var(--color-primary-soft);
+  border-color: var(--role-companion-border);
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.seo-page .seo-tool-pill.muted {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .seo-page .seo-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .seo-page .seo-steps-grid,
+  .seo-page .seo-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .seo-page .seo-hero {
+    padding: 36px 0 48px;
+  }
+
+  .seo-page .seo-section {
+    padding: 48px 0;
+  }
+
+  .seo-page .seo-art-stage {
+    padding: 14px;
+    border-radius: 24px;
+  }
+
+  .seo-page .seo-art-triptych {
+    gap: 8px;
+  }
+
+  .seo-page .seo-art-triptych .seo-art-card:nth-child(2) {
+    transform: translateY(-6px);
+  }
+
+  .seo-page .seo-art-duo,
+  .seo-page .seo-art-collage {
+    gap: 10px;
+  }
+
+  .seo-page .seo-art-stack {
+    gap: 10px;
+  }
+
+  .seo-page .seo-art-card {
+    padding: 4px;
+    border-radius: 16px;
+  }
+
+  .seo-page .seo-art-card img {
+    border-radius: 12px;
+  }
+
+  .seo-page .seo-art-caption {
+    font-size: 11px;
+    margin-top: 6px;
+  }
+
+  .seo-page .seo-card {
+    padding: 22px;
+  }
+
+  .seo-page .seo-faq-item summary {
+    padding: 16px 18px;
+    font-size: 15px;
+  }
+
+  .seo-page .seo-faq-answer {
+    padding: 0 18px 16px;
+    font-size: 14.5px;
+  }
+
+  .seo-page .seo-tools-strip {
+    padding: 22px 18px;
+  }
+
+  .seo-page .seo-cta-primary {
+    width: 100%;
+  }
+
+  .seo-page .seo-trust-line {
+    border-radius: 16px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+}
