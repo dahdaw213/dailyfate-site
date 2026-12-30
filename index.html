@@ -27,7 +27,9 @@
     />
     <meta name="twitter:image" content="https://dahdaw213.github.io/dailyfate-site/og-cover.jpg" />
     <meta name="theme-color" content="#FAFBFC" />
+    <link rel="manifest" href="./app/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="./app/assets/icon.svg" />
+    <link rel="apple-touch-icon" href="./app/assets/icon-192.png" />
     <link rel="stylesheet" href="./styles.css" />
     <script type="application/ld+json">
       {
@@ -528,6 +530,8 @@
             <a href="./daily-rune-iching-draw.html" data-i18n="tool_rune">I Ching &amp; Runes</a>
             <span class="footer-tools-sep" aria-hidden="true">·</span>
             <a href="./2-minute-atomic-habits-tracker.html" data-i18n="tool_habits">2-Min Atomic Habits</a>
+            <span class="footer-tools-sep" aria-hidden="true">·</span>
+            <a href="./2027-intention-tarot-reset.html" data-i18n="tool_2027">2027 Intention Reset</a>
           </div>
         </nav>
         <p class="footer-disclaimer" data-i18n="footer_disc">
@@ -658,6 +662,7 @@
             tool_stoic: 'Stoic Reflection',
             tool_rune: 'I Ching & Runes',
             tool_habits: '2-Min Atomic Habits',
+            tool_2027: '2027 Intention Reset',
             footer_disc: 'DailyFate is a daily wellness and self-reflection companion. It is not medical or clinical therapy, and reflection cards are for creative perspective only. If you are in crisis, please reach out to local emergency services or call/text 988 (US) / 400-161-9995 (CN).'
           },
           zh: {
@@ -773,6 +778,7 @@
             tool_stoic: '斯多葛晨间反思',
             tool_rune: '易经与符文抽签',
             tool_habits: '2 分钟原子习惯',
+            tool_2027: '2027 新年三卡重启',
             footer_disc: 'DailyFate 是面向日常情绪陪伴与自我反思的轻盈空间，不提供医疗或临床心理诊疗；灵感卡片仅用于积极视角启发。如正经历紧急危机，请联系当地急救或致电心理援助热线 400-161-9995 / 12320 / 988（美国）。'
           }
         };
@@ -1209,6 +1215,17 @@
 
         applyLang(resolveLang());
         trackMetric('df31_live_visit_landing', true);
+
+        if ('serviceWorker' in navigator) {
+          var registerSw = function () {
+            navigator.serviceWorker.register('./sw.js').catch(function () {});
+          };
+          if (document.readyState === 'complete') {
+            registerSw();
+          } else {
+            window.addEventListener('load', registerSw);
+          }
+        }
       })();
     </script>
   </body>

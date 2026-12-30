@@ -47,6 +47,7 @@
 - [Free Stoic Control Circle & Morning Reflection Tool](https://dahdaw213.github.io/dailyfate-site/stoic-morning-reflection.html)
 - [Free Daily I Ching Hexagram & Rune Draw (No Login)](https://dahdaw213.github.io/dailyfate-site/daily-rune-iching-draw.html)
 - [Free 2-Minute Atomic Habits & Identity Votes Tracker (No Account)](https://dahdaw213.github.io/dailyfate-site/2-minute-atomic-habits-tracker.html)
+- [Free 2027 Year-Ahead 3-Card Tarot & Intention Reset (No Sign-Up)](https://dahdaw213.github.io/dailyfate-site/2027-intention-tarot-reset.html)
 
 ### Local-First Privacy
 - **100% On-Device Personal Data** — Conversations, reflections, habits, memories, and any optional personal AI key stay strictly on your device and are never transmitted to DailyFate servers.
