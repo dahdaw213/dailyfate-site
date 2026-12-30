@@ -21,6 +21,8 @@
   <a href="https://dahdaw213.github.io/dailyfate-site/privacy.html"><strong>🔒 Privacy Policy</strong></a>
 </p>
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools)
+
 ---
 
 ## English · What is DailyFate?

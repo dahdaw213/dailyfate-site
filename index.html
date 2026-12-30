@@ -98,7 +98,7 @@
             <button type="button" class="lang-btn" data-set-lang="en">EN</button>
             <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
           </div>
-          <a class="btn btn-ink btn-sm" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="header_open">Open App</a>
+          <a class="btn btn-ink btn-sm" href="./app/?start=direct" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="header_open">Open App</a>
         </div>
       </div>
     </header>
@@ -122,8 +122,8 @@
             </p>
 
             <div class="hero-cta-row">
-              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="hero_cta_primary">
-                Open DailyFate →
+              <a class="btn btn-coral btn-lg" href="./app/?start=direct" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="hero_cta_primary">
+                Start in 3 Seconds — Free →
               </a>
               <a class="btn btn-ghost btn-lg" href="#companions" data-i18n="hero_cta_secondary">
                 Explore
@@ -150,7 +150,7 @@
               <img src="./app/assets/art/card-open-horizon.jpg" alt="" />
             </div>
 
-            <aside class="preview-card" aria-label="Interactive DailyFate Preview">
+            <aside class="preview-card" aria-label="Interactive DailyFate 3-Second Ritual">
               <div class="preview-header">
                 <div class="preview-room-wrap">
                   <div class="preview-mini-avatars" aria-hidden="true">
@@ -158,24 +158,48 @@
                     <img src="./app/assets/art/avatar-claire.jpg" alt="" />
                     <img src="./app/assets/art/avatar-luma.jpg" alt="" />
                   </div>
-                  <span class="preview-room-name" data-i18n="preview_room">Morning Circle</span>
+                  <span class="preview-room-name" data-i18n="hero_ritual_prompt">How does your mind feel right now?</span>
                 </div>
-                <span class="preview-badge" data-i18n="preview_badge">3 companions here</span>
+                <span class="preview-badge" data-i18n="hero_ritual_pill">3-sec interactive</span>
               </div>
 
-              <div class="preview-mood-tabs" role="tablist" aria-label="Try a moment">
-                <button type="button" class="mood-tab active" data-preview-tab="0" data-i18n="tab_0">
-                  Pre-meeting
+              <div class="hero-ritual-pills" role="tablist" aria-label="Choose your current mood or draw a card">
+                <button type="button" class="mood-tab active" role="tab" aria-selected="true" data-hero-mood="racing" data-i18n="mood_racing">
+                  Racing mind
                 </button>
-                <button type="button" class="mood-tab" data-preview-tab="1" data-i18n="tab_1">
-                  Need focus
+                <button type="button" class="mood-tab" role="tab" aria-selected="false" data-hero-mood="low" data-i18n="mood_low">
+                  Low energy
                 </button>
-                <button type="button" class="mood-tab" data-preview-tab="2" data-i18n="tab_2">
+                <button type="button" class="mood-tab" role="tab" aria-selected="false" data-hero-mood="big-moment" data-i18n="mood_big_moment">
+                  Big moment
+                </button>
+                <button type="button" class="mood-tab" role="tab" aria-selected="false" data-hero-mood="card" data-i18n="mood_card">
                   Draw a card
                 </button>
               </div>
 
-              <div class="preview-stream" id="hero-preview-stream"></div>
+              <div class="ritual-reveal" id="hero-ritual-reveal" aria-live="polite"></div>
+
+              <div class="ritual-cta-area">
+                <a
+                  id="hero-ritual-cta"
+                  class="btn btn-coral ritual-cta-btn"
+                  href="./app/?mood=racing&amp;start=direct&amp;lang=en"
+                  data-track-metric="df31_live_click_open_app"
+                >
+                  Continue calming with Sunny &amp; Claire →
+                </a>
+                <a
+                  id="hero-ritual-journey-link"
+                  class="ritual-journey-link"
+                  href="./app/?journey=calm-pressure&amp;start=direct"
+                  data-keep-lang
+                  data-track-metric="df31_live_click_open_app"
+                  data-i18n="hero_ritual_journey"
+                >
+                  Or try Day 1 of a 7-Day Guided Journey (Free)
+                </a>
+              </div>
             </aside>
           </div>
         </div>
@@ -399,7 +423,7 @@
                   <li data-i18n="pr_free_f4">Weekly Sunlit Growth Letter &amp; Day 1 of all 7-Day Journeys</li>
                 </ul>
               </div>
-              <a class="btn btn-ghost pricing-cta" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="pr_free_cta">
+              <a class="btn btn-ghost pricing-cta" href="./app/?start=direct" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="pr_free_cta">
                 Start Free Now →
               </a>
             </article>
@@ -471,7 +495,7 @@
               <p data-i18n="closing_p">
                 Step into your sunlit space in seconds — free to start, private by design, and gentle on your attention.
               </p>
-              <a class="btn btn-coral btn-lg" href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="closing_cta">
+              <a class="btn btn-coral btn-lg" href="./app/?start=direct" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="closing_cta">
                 Open DailyFate →
               </a>
             </div>
@@ -487,7 +511,7 @@
             <strong>DailyFate</strong> · <span data-i18n="footer_tag">Your luminous daily companion space</span>
           </div>
           <div class="footer-links">
-            <a href="./app/" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="footer_app">Open App</a>
+            <a href="./app/?start=direct" data-keep-lang data-track-metric="df31_live_click_open_app" data-i18n="footer_app">Open App</a>
             <a href="./privacy.html" data-keep-lang data-i18n="footer_privacy">Privacy</a>
             <a href="./terms.html" data-keep-lang data-i18n="footer_terms">Terms</a>
           </div>
@@ -515,8 +539,10 @@
     <script>
       (function () {
         var STORAGE_KEY = 'dailyfate_v2_lang';
+        var ALLOWED_METRIC_KEY = /^df31_live_[a-z0-9_]{1,48}$/;
         var currentLang = 'en';
-        var currentTab = 0;
+        var currentMood = 'racing';
+        var currentCardIndex = 0;
 
         var copy = {
           en: {
@@ -529,14 +555,16 @@
             hero_pill: 'Three bright minutes a day',
             hero_h1: 'Feel lighter, clearer,\nand stronger every day.',
             hero_sub: 'Four warm companions in one sunlit space — lifting your mood, turning overwhelm into 2-minute wins, and reflecting with collectible watercolor art.',
-            hero_cta_primary: 'Open DailyFate →',
+            hero_cta_primary: 'Start in 3 Seconds — Free →',
             hero_cta_secondary: 'Explore',
             hero_trust: 'No sign-up · Free · Private on device',
-            preview_room: 'Morning Circle',
-            preview_badge: '3 companions here',
-            tab_0: 'Pre-meeting',
-            tab_1: 'Need focus',
-            tab_2: 'Draw a card',
+            hero_ritual_prompt: 'How does your mind feel right now?',
+            hero_ritual_pill: '3-sec interactive',
+            mood_racing: 'Racing mind',
+            mood_low: 'Low energy',
+            mood_big_moment: 'Big moment',
+            mood_card: 'Draw a card',
+            hero_ritual_journey: 'Or try Day 1 of a 7-Day Guided Journey (Free)',
             sec1_kicker: 'Your Morning Circle',
             sec1_title: 'Meet Your Four Companions',
             sec1_desc: 'Warm voices that adapt to your pace — talk with the whole circle, switch to 1-on-1 focus, or pause anyone anytime.',
@@ -642,14 +670,16 @@
             hero_pill: '每天三分钟 · 你的向阳陪伴空间',
             hero_h1: '把每一天过得\n更轻盈、更有心力。',
             hero_sub: '四位温暖伙伴围坐身边——接住情绪、陪你迈出 2 分钟小步、翻开晨光水彩卡，让好状态自然发生。',
-            hero_cta_primary: '开启今日好状态 →',
+            hero_cta_primary: '3 秒直接进入体验 →',
             hero_cta_secondary: '先看看画面',
             hero_trust: '免注册 · 免费即用 · 数据只留在你的设备',
-            preview_room: '晨光陪伴群聊',
-            preview_badge: '3 位伙伴在线',
-            tab_0: '有点紧张',
-            tab_1: '想找动力',
-            tab_2: '翻张灵感卡',
+            hero_ritual_prompt: '此刻心里是什么状态？',
+            hero_ritual_pill: '3 秒直接体验',
+            mood_racing: '思绪停不下来',
+            mood_low: '提不起劲',
+            mood_big_moment: '面临重要时刻',
+            mood_card: '抽一张晨光卡',
+            hero_ritual_journey: '或免费体验 7 天成长旅程第 1 天',
             sec1_kicker: '温柔而清澈的陪伴',
             sec1_title: '遇见你的四位伙伴',
             sec1_desc: '随时同席畅聊，或一键切回 1 对 1 安静对话；你永远掌控谁留在房间里。',
@@ -747,122 +777,201 @@
           }
         };
 
-        var scenarios = {
-          en: [
-            {
-              user: 'Big product review tomorrow morning and my mind keeps racing.',
-              replies: [
-                {
-                  cls: 'sunny',
-                  avatar: './app/assets/art/avatar-sunny.jpg',
-                  name: 'Sunny',
-                  tag: 'Warm Support',
-                  text: 'Feeling butterflies just means you care about your craft. Drop your shoulders — you only need to show up human and clear.'
-                },
-                {
-                  cls: 'claire',
-                  avatar: './app/assets/art/avatar-claire.jpg',
-                  name: 'Claire',
-                  tag: '2-Min Step',
-                  text: 'Spend 2 minutes writing your top 3 opening bullets on paper, then let the rest of tonight be yours.'
-                }
-              ]
+        var heroCardDeck = [
+          {
+            img: './app/assets/art/card-morning-sun.jpg',
+            en: {
+              kicker: 'Watercolor Card · 1 of 6',
+              title: 'Morning Sun · Warm Clarity',
+              sunny: 'Fresh daylight has a quiet way of untangling what felt heavy five minutes ago — let today start gentle.',
+              claire: 'Look toward natural light for 10 seconds and name the 1 thing that truly matters today.'
             },
-            {
-              user: 'Mid-afternoon slump… I cannot seem to get started.',
-              replies: [
-                {
-                  cls: 'sunny',
-                  avatar: './app/assets/art/avatar-sunny.jpg',
-                  name: 'Sunny',
-                  tag: 'Gentle Reset',
-                  text: 'Low-battery afternoons are completely human. Take a sip of water — zero guilt, just a soft restart.'
-                },
-                {
-                  cls: 'claire',
-                  avatar: './app/assets/art/avatar-claire.jpg',
-                  name: 'Claire',
-                  tag: 'Atomic Habit',
-                  text: 'Set a 2-minute timer for just 3 rough outline lines. You can stop after 120 seconds — starting is the whole win.'
-                }
-              ]
-            },
-            {
-              user: '@Luma draw a sunlit card for my week.',
-              replies: [
-                {
-                  cls: 'luma',
-                  avatar: './app/assets/art/avatar-luma.jpg',
-                  name: 'Luma',
-                  tag: 'Morning Sun',
-                  text: 'Morning Sun appeared — fresh daylight simplifies what felt tangled yesterday. Keep today warm and uncomplicated.',
-                  card: {
-                    img: './app/assets/art/card-morning-sun.jpg',
-                    title: 'Morning Sun · Warm Clarity',
-                    sub: '2-min step: step toward daylight and name your top priority.'
-                  }
-                }
-              ]
+            zh: {
+              kicker: '晨光水彩卡 · 第 1 / 6 张',
+              title: '晨光 · 明朗清澈',
+              sunny: '清晨的光线总能把昨夜缠绕的思绪照得简单明亮，今天就从轻盈从容开始。',
+              claire: '抬头看一眼窗外自然光 10 秒，只说出今天最想做好的一件事。'
             }
-          ],
-          zh: [
-            {
-              user: '明天上午有重要汇报，脑子里一直在反复预演，有点紧张。',
-              replies: [
-                {
-                  cls: 'sunny',
-                  avatar: './app/assets/art/avatar-sunny.jpg',
-                  name: '暖阳',
-                  tag: '温暖接住',
-                  text: '会紧张恰恰说明你非常在意这次表达。先松开双肩轻呼一口气——今晚不必逐字完美，带着真诚上场就很好。'
-                },
-                {
-                  cls: 'claire',
-                  avatar: './app/assets/art/avatar-claire.jpg',
-                  name: '清明',
-                  tag: '2 分钟小步',
-                  text: '花 2 分钟在纸上只写开场 3 个关键词，写完就合上本子，把今晚剩下的时间还给自己。'
-                }
-              ]
+          },
+          {
+            img: './app/assets/art/card-guiding-star.jpg',
+            en: {
+              kicker: 'Watercolor Card · 2 of 6',
+              title: 'Guiding Star · Gentle Direction',
+              sunny: 'You do not have to see the whole staircase right now — one steady bright marker is more than enough.',
+              claire: 'Write one tiny 5-word note for your next move and close every extra tab.'
             },
-            {
-              user: '午后有点提不起劲，对着电脑一直发呆…',
-              replies: [
-                {
-                  cls: 'sunny',
-                  avatar: './app/assets/art/avatar-sunny.jpg',
-                  name: '暖阳',
-                  tag: '柔和重启',
-                  text: '电量偏低太正常啦，先别责怪自己。喝口温水，我们不用冲刺，轻松找回手感就好。'
-                },
-                {
-                  cls: 'claire',
-                  avatar: './app/assets/art/avatar-claire.jpg',
-                  name: '清明',
-                  tag: '原子习惯',
-                  text: '定个 2 分钟闹钟，只写 3 行粗糙提纲或回 1 条小消息。120 秒后随时可以停——启动本身就是胜利。'
-                }
-              ]
-            },
-            {
-              user: '@星禾 帮我抽一张这周的晨光灵感卡。',
-              replies: [
-                {
-                  cls: 'luma',
-                  avatar: './app/assets/art/avatar-luma.jpg',
-                  name: '星禾',
-                  tag: '晨光卡',
-                  text: '为你翻开了「晨光」——清晨光线会把昨夜缠绕的思绪照得简单明亮，今天只需专注最温柔的一小步。',
-                  card: {
-                    img: './app/assets/art/card-morning-sun.jpg',
-                    title: '晨光 · 明朗清澈',
-                    sub: '2 分钟小步：推开窗迎一点自然光，说出今天最想做好的一件事。'
-                  }
-                }
-              ]
+            zh: {
+              kicker: '晨光水彩卡 · 第 2 / 6 张',
+              title: '启明星 · 温柔指引',
+              sunny: '不必此刻就看清整条长路，手里握着眼前这一束微亮的方向就已经足够。',
+              claire: '用不超过十个字写下眼前最清晰的下一步，先关掉多余的分心标签页。'
             }
-          ]
+          },
+          {
+            img: './app/assets/art/card-open-horizon.jpg',
+            en: {
+              kicker: 'Watercolor Card · 3 of 6',
+              title: 'Open Horizon · Room to Breathe',
+              sunny: 'When your chest feels tight, stepping back even one inch brings back the sky around the problem.',
+              claire: 'Unclench your jaw, drop your shoulders 2 cm, and take one slow 6-second exhale.'
+            },
+            zh: {
+              kicker: '晨光水彩卡 · 第 3 / 6 张',
+              title: '开阔地平线 · 留白呼吸',
+              sunny: '心里发闷的时候，只要轻轻退后半步，问题周围的天空就会重新敞亮起来。',
+              claire: '松开牙关、把双肩放低一点，慢慢做一次 6 秒长呼气。'
+            }
+          },
+          {
+            img: './app/assets/art/card-quiet-strength.jpg',
+            en: {
+              kicker: 'Watercolor Card · 4 of 6',
+              title: 'Quiet Strength · Steady Core',
+              sunny: 'Real steadiness is not loud or rushed — you already carry more calm than this busy moment admits.',
+              claire: 'Place one hand over your ribs for 3 slow breaths and finish just one calm sentence.'
+            },
+            zh: {
+              kicker: '晨光水彩卡 · 第 4 / 6 张',
+              title: '沉静力量 · 内在笃定',
+              sunny: '真正的笃定从不喧哗也不慌张——你身上早已拥有比此刻更稳的力量。',
+              claire: '轻按胸口做 3 次平稳深呼吸，只从容完成眼前的第一句表达。'
+            }
+          },
+          {
+            img: './app/assets/art/card-fresh-step.jpg',
+            en: {
+              kicker: 'Watercolor Card · 5 of 6',
+              title: 'Fresh Step · Kind Momentum',
+              sunny: 'A tiny imperfect start beats hours of waiting to feel ready — let this small step count in full.',
+              claire: 'Open one blank note and type 3 messy lines — you can stop after 60 seconds.'
+            },
+            zh: {
+              kicker: '晨光水彩卡 · 第 5 / 6 张',
+              title: '轻盈第一步 · 温柔启动',
+              sunny: '一个微小而不完美的开始，胜过原地等待完美状态——这一小步完全算数。',
+              claire: '打开空白页随手敲下 3 行草稿，满 60 秒后随时可以停。'
+            }
+          },
+          {
+            img: './app/assets/art/card-balanced-flow.jpg',
+            en: {
+              kicker: 'Watercolor Card · 6 of 6',
+              title: 'Balanced Flow · Easy Rhythm',
+              sunny: 'You are allowed to move at a human pace today — calm rhythm always outlasts frantic urgency.',
+              claire: 'Take a sip of water and pick just 1 thing to do slowly instead of 3 things fast.'
+            },
+            zh: {
+              kicker: '晨光水彩卡 · 第 6 / 6 张',
+              title: '平衡之流 · 舒展节奏',
+              sunny: '今天允许自己按舒服的人类节奏前行——平稳韵律永远比匆忙冲刺走得更远。',
+              claire: '喝一口温水，把眼前的事精简成只慢稳做好 1 件。'
+            }
+          }
+        ];
+
+        var ritualContent = {
+          racing: {
+            img: './app/assets/art/card-balanced-flow.jpg',
+            en: {
+              kicker: 'Balanced Flow · Instant Relief',
+              title: 'Quiet the noise in 60 seconds',
+              sunnyName: 'Sunny',
+              sunnyTag: 'Warm Exhale',
+              sunny: 'A racing mind is not a flaw — it just means too many browser tabs are open in your chest at once.',
+              claireName: 'Claire',
+              claireTag: '60-Sec Action',
+              claire: 'Exhale for 6 seconds, then name just ONE thought to keep and park the rest for later.',
+              cta: 'Continue calming with Sunny & Claire →'
+            },
+            zh: {
+              kicker: '平衡之流 · 3 秒即刻降噪',
+              title: '60 秒让翻涌的思绪静下来',
+              sunnyName: '暖阳',
+              sunnyTag: '温暖呼气',
+              sunny: '脑子停不下来并不是你的错，只是心里同时开着太多标签页，先一起合上多余的吧。',
+              claireName: '清明',
+              claireTag: '60 秒小步',
+              claire: '慢慢做一次 6 秒长呼气，只挑出眼前最想理清的「1 件事」，其余先暂存一边。',
+              cta: '带着这份状态直接聊（免注册）→'
+            }
+          },
+          low: {
+            img: './app/assets/art/card-fresh-step.jpg',
+            en: {
+              kicker: 'Fresh Step · Zero-Guilt Restart',
+              title: 'Lift low energy without forcing it',
+              sunnyName: 'Sunny',
+              sunnyTag: 'Warm Exhale',
+              sunny: 'Low-battery days are completely human — drop the guilt first and let a soft restart count.',
+              claireName: 'Claire',
+              claireTag: '60-Sec Action',
+              claire: 'Take one sip of water and shrink your next task to a 60-second start (just 3 rough lines).',
+              cta: 'Pick one 2-minute win in DailyFate →'
+            },
+            zh: {
+              kicker: '轻盈第一步 · 零自责重启',
+              title: '电量偏低时，不硬撑也能重新动起来',
+              sunnyName: '暖阳',
+              sunnyTag: '温暖接住',
+              sunny: '提不起劲太正常了，先别苛责自己——不逼自己冲刺，柔和地找回手感就很好。',
+              claireName: '清明',
+              claireTag: '60 秒小步',
+              claire: '先喝一口温水，把眼前的事缩成 60 秒就能开头的微小一步（比如只写 3 行草稿）。',
+              cta: '直接挑一个 2 分钟小胜利 →'
+            }
+          },
+          'big-moment': {
+            img: './app/assets/art/card-quiet-strength.jpg',
+            en: {
+              kicker: 'Quiet Strength · Pre-Moment Calm',
+              title: 'Steady your voice before you walk in',
+              sunnyName: 'Sunny',
+              sunnyTag: 'Warm Exhale',
+              sunny: 'Feeling butterflies simply means you care — drop your shoulders, you only need to show up human and clear.',
+              claireName: 'Claire',
+              claireTag: '60-Sec Action',
+              claire: 'Take one 4-second inhale and 6-second exhale, then pick the single 1-line point you want remembered.',
+              cta: 'Start 60-sec pre-moment reset →'
+            },
+            zh: {
+              kicker: '沉静力量 · 重要时刻稳心',
+              title: '上场前 60 秒，把紧张化作沉稳',
+              sunnyName: '暖阳',
+              sunnyTag: '温暖稳心',
+              sunny: '会紧张恰恰说明你在意这次表现。轻沉双肩，你不需要完美，真诚清晰地开口就很好。',
+              claireName: '清明',
+              claireTag: '60 秒小步',
+              claire: '先做一次 4 秒吸气、6 秒缓呼，并在心里只锁定最想让对方记住的那 1 句话。',
+              cta: '直接开启会前 60 秒稳心 →'
+            }
+          },
+          card: {
+            en: {
+              sunnyName: 'Sunny',
+              sunnyTag: 'Warm Exhale',
+              claireName: 'Claire',
+              claireTag: '60-Sec Action',
+              drawAnother: 'Draw another',
+              cta: 'Flip your full 3-card sunlit spread →'
+            },
+            zh: {
+              sunnyName: '暖阳',
+              sunnyTag: '温暖解读',
+              claireName: '清明',
+              claireTag: '60 秒小步',
+              drawAnother: '换一张',
+              cta: '立刻翻开完整晨光三卡 →'
+            }
+          }
         };
+
+        function buildRitualHref(mood, lang) {
+          if (mood === 'card') {
+            return './app/?ritual=cards&lang=' + encodeURIComponent(lang);
+          }
+          return './app/?mood=' + encodeURIComponent(mood) + '&start=direct&lang=' + encodeURIComponent(lang);
+        }
 
         function setMultilineText(el, text) {
           var frag = document.createDocumentFragment();
@@ -874,77 +983,128 @@
           el.replaceChildren(frag);
         }
 
-        function renderPreview() {
-          var list = scenarios[currentLang] || scenarios.en;
-          var item = list[currentTab] || list[0];
-          var stream = document.getElementById('hero-preview-stream');
-          if (!stream) return;
+        function createGuidanceRow(cls, avatarSrc, name, tag, text) {
+          var row = document.createElement('div');
+          row.className = 'pv-row';
+
+          var avatar = document.createElement('img');
+          avatar.className = 'pv-row-avatar';
+          avatar.src = avatarSrc;
+          avatar.alt = name;
+          row.appendChild(avatar);
+
+          var bubble = document.createElement('div');
+          bubble.className = 'pv-bubble ' + cls;
+
+          var head = document.createElement('div');
+          head.className = 'pv-role-head';
+          var nameSpan = document.createElement('span');
+          nameSpan.textContent = name;
+          var tagSpan = document.createElement('span');
+          tagSpan.className = 'pv-tag';
+          tagSpan.textContent = tag;
+          head.appendChild(nameSpan);
+          head.appendChild(tagSpan);
+          bubble.appendChild(head);
+
+          var bodyDiv = document.createElement('div');
+          bodyDiv.textContent = text;
+          bubble.appendChild(bodyDiv);
+
+          row.appendChild(bubble);
+          return row;
+        }
+
+        function renderRitual() {
+          var reveal = document.getElementById('hero-ritual-reveal');
+          var ctaEl = document.getElementById('hero-ritual-cta');
+          if (!reveal) return;
+
+          var lang = currentLang === 'zh' ? 'zh' : 'en';
+          var isCardMode = currentMood === 'card';
+          var cfg = ritualContent[currentMood] || ritualContent.racing;
+          var loc = cfg[lang];
+          var cardEntry = heroCardDeck[currentCardIndex % heroCardDeck.length];
+          var cardLoc = cardEntry[lang];
+
+          var artSrc = isCardMode ? cardEntry.img : cfg.img;
+          var artKicker = isCardMode ? cardLoc.kicker : loc.kicker;
+          var artTitle = isCardMode ? cardLoc.title : loc.title;
+          var sunnyText = isCardMode ? cardLoc.sunny : loc.sunny;
+          var claireText = isCardMode ? cardLoc.claire : loc.claire;
 
           var frag = document.createDocumentFragment();
-          var userDiv = document.createElement('div');
-          userDiv.className = 'pv-user';
-          userDiv.textContent = item.user;
-          frag.appendChild(userDiv);
 
-          item.replies.forEach(function (r) {
-            var row = document.createElement('div');
-            row.className = 'pv-row';
+          var artStrip = document.createElement('div');
+          artStrip.className = 'ritual-art-strip';
 
-            var avatar = document.createElement('img');
-            avatar.className = 'pv-row-avatar';
-            avatar.src = r.avatar;
-            avatar.alt = r.name;
-            row.appendChild(avatar);
+          var artImg = document.createElement('img');
+          artImg.className = 'ritual-art-thumb';
+          artImg.src = artSrc;
+          artImg.alt = artTitle;
+          artStrip.appendChild(artImg);
 
-            var bubble = document.createElement('div');
-            bubble.className = 'pv-bubble ' + r.cls;
+          var artMeta = document.createElement('div');
+          artMeta.className = 'ritual-art-meta';
 
-            var head = document.createElement('div');
-            head.className = 'pv-role-head';
-            var nameSpan = document.createElement('span');
-            nameSpan.textContent = r.name;
-            var tagSpan = document.createElement('span');
-            tagSpan.className = 'pv-tag';
-            tagSpan.textContent = r.tag;
-            head.appendChild(nameSpan);
-            head.appendChild(tagSpan);
-            bubble.appendChild(head);
+          var kickerDiv = document.createElement('div');
+          kickerDiv.className = 'ritual-art-kicker';
+          kickerDiv.textContent = artKicker;
+          artMeta.appendChild(kickerDiv);
 
-            var bodyDiv = document.createElement('div');
-            bodyDiv.textContent = r.text;
-            bubble.appendChild(bodyDiv);
+          var titleDiv = document.createElement('div');
+          titleDiv.className = 'ritual-art-title';
+          titleDiv.textContent = artTitle;
+          artMeta.appendChild(titleDiv);
 
-            if (r.card) {
-              var miniCard = document.createElement('div');
-              miniCard.className = 'pv-mini-card';
+          if (isCardMode) {
+            var drawBtn = document.createElement('button');
+            drawBtn.type = 'button';
+            drawBtn.className = 'ritual-draw-another';
+            drawBtn.setAttribute('data-hero-draw-another', 'true');
+            drawBtn.textContent = loc.drawAnother + ' ↻';
+            drawBtn.addEventListener('click', function () {
+              currentCardIndex = (currentCardIndex + 1) % heroCardDeck.length;
+              trackMetric('df31_live_click_hero_ritual', true);
+              renderRitual();
+            });
+            artMeta.appendChild(drawBtn);
+          }
 
-              var cardImg = document.createElement('img');
-              cardImg.src = r.card.img;
-              cardImg.alt = r.card.title;
-              miniCard.appendChild(cardImg);
+          artStrip.appendChild(artMeta);
+          frag.appendChild(artStrip);
 
-              var cardMeta = document.createElement('div');
-              var cardTitle = document.createElement('div');
-              cardTitle.className = 'pv-mini-card-title';
-              cardTitle.textContent = r.card.title;
-              var cardSub = document.createElement('div');
-              cardSub.className = 'pv-mini-card-sub';
-              cardSub.textContent = r.card.sub;
-              cardMeta.appendChild(cardTitle);
-              cardMeta.appendChild(cardSub);
-              miniCard.appendChild(cardMeta);
+          var guidance = document.createElement('div');
+          guidance.className = 'ritual-guidance-stack';
+          guidance.appendChild(
+            createGuidanceRow(
+              'sunny',
+              './app/assets/art/avatar-sunny.jpg',
+              loc.sunnyName,
+              loc.sunnyTag,
+              sunnyText
+            )
+          );
+          guidance.appendChild(
+            createGuidanceRow(
+              'claire',
+              './app/assets/art/avatar-claire.jpg',
+              loc.claireName,
+              loc.claireTag,
+              claireText
+            )
+          );
+          frag.appendChild(guidance);
 
-              bubble.appendChild(miniCard);
-            }
+          reveal.replaceChildren(frag);
 
-            row.appendChild(bubble);
-            frag.appendChild(row);
-          });
+          if (ctaEl) {
+            ctaEl.textContent = loc.cta;
+            ctaEl.setAttribute('href', buildRitualHref(currentMood, lang));
+          }
 
-          stream.replaceChildren(frag);
-
-          document.querySelectorAll('[data-preview-tab]').forEach(function (btn) {
-            var active = Number(btn.getAttribute('data-preview-tab')) === currentTab;
+          document.querySelectorAll('[data-hero-mood]').forEach(function (btn) {
+            var active = btn.getAttribute('data-hero-mood') === currentMood;
             btn.classList.toggle('active', active);
             btn.setAttribute('aria-selected', active ? 'true' : 'false');
           });
@@ -994,7 +1154,7 @@
             link.setAttribute('href', base + '?' + params.toString());
           });
 
-          renderPreview();
+          renderRitual();
         }
 
         document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
@@ -1009,15 +1169,19 @@
           });
         });
 
-        document.querySelectorAll('[data-preview-tab]').forEach(function (btn) {
+        document.querySelectorAll('[data-hero-mood]').forEach(function (btn) {
           btn.addEventListener('click', function () {
-            currentTab = Number(btn.getAttribute('data-preview-tab')) || 0;
-            renderPreview();
+            var nextMood = btn.getAttribute('data-hero-mood');
+            if (!nextMood || !ritualContent[nextMood]) return;
+            currentMood = nextMood;
+            trackMetric('df31_live_click_hero_ritual', true);
+            renderRitual();
           });
         });
 
         function trackMetric(key, oncePerSession) {
-          if (!key || window.location.hostname !== 'dahdaw213.github.io') return;
+          if (typeof key !== 'string' || !ALLOWED_METRIC_KEY.test(key)) return;
+          if (window.location.hostname !== 'dahdaw213.github.io') return;
           if (typeof navigator !== 'undefined' && navigator.webdriver) return;
           if (typeof fetch !== 'function') return;
           if (oncePerSession) {
