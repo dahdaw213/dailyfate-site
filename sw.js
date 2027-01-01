@@ -1,5 +1,5 @@
-/* DailyFate Lightweight Offline PWA Service Worker (v3.1.4) */
-const CACHE_NAME = 'dailyfate-pwa-v314';
+/* DailyFate Lightweight Offline PWA Service Worker (v3.2.0) */
+const CACHE_NAME = 'dailyfate-pwa-v320';
 
 const PRECACHE_URLS = [
   './',
