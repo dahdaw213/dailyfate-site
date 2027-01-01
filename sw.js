@@ -1,5 +1,5 @@
-/* DailyFate Lightweight Offline PWA Service Worker (v3.2.0) */
-const CACHE_NAME = 'dailyfate-pwa-v320';
+/* DailyFate Lightweight Offline PWA Service Worker (v4.0.0) */
+const CACHE_NAME = 'dailyfate-pwa-v400';
 
 const PRECACHE_URLS = [
   './',
@@ -49,11 +49,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Strictly same-origin HTTP(S) only — never intercept countapi, OpenRouter, Gemini, or external requests
+  // Strictly same-origin HTTP(S) only — never intercept /api/*, SSE streams, quota checks, or external requests
   if (url.origin !== self.location.origin) {
     return;
   }
   if (url.protocol !== 'http:' && url.protocol !== 'https:') {
+    return;
+  }
+  if (url.pathname.startsWith('/api/') || url.pathname.includes('/api/v1/')) {
     return;
   }
 

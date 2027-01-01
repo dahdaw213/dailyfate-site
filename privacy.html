@@ -67,40 +67,40 @@
       <div class="container">
         <article class="legal-card">
           <h1 data-i18n="h1">Privacy Policy</h1>
-          <p class="legal-meta" data-i18n="meta">DailyFate · Local-First Privacy · Updated December 2026</p>
+          <p class="legal-meta" data-i18n="meta">DailyFate · Stateless Real-AI &amp; Local-First Privacy · Updated January 2027</p>
 
           <div class="legal-callout" data-i18n="callout">
-            Plain-language summary: Your conversations, reflections, memories, and optional personal API keys stay 100% on your device and are never transmitted to DailyFate servers. We require no account, run no ads or behavioral trackers, and record only anonymous, cookieless aggregate page-view and click totals to understand basic product demand.
+            Plain-language summary: Your conversations, memories, habits, and tomorrow notes are stored only on your device — never in a DailyFate database. When you use DailyFate Cloud AI (default), your message is processed statelessly to stream a real-time reply and is never logged on our servers or used for model training. We use one anonymous, signed HttpOnly fair-use cookie (df_dev) strictly to prevent automated abuse, with zero ads and zero behavioral tracking.
           </div>
 
           <h2 data-i18n="s1_t">1. On-Device Data Storage</h2>
           <p data-i18n="s1_p">
-            Your display name, companion preferences, conversations, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, and editable "About You" memories stay 100% on your device in your browser and are never transmitted to DailyFate servers.
+            Your display name, perspective lens, companion preferences, chat history, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, tomorrow notes, and editable "About You" memories are stored strictly in your browser on your device. DailyFate operates no user-account database and cannot browse your personal history.
           </p>
 
           <h2 data-i18n="s2_t">2. Transparent &amp; Editable Memory</h2>
           <p data-i18n="s2_p">
-            Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all data from Settings.
+            Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all local data from Settings.
           </p>
 
-          <h2 data-i18n="s3_t">3. Optional Personal AI Key</h2>
+          <h2 data-i18n="s3_t">3. Stateless Real-AI Processing &amp; Optional Personal Key</h2>
           <p data-i18n="s3_p">
-            Out of the box, DailyFate’s AI companions run 100% locally on your device — your chats, reflections, and memories never leave your browser. If you voluntarily enter your own third-party AI key in Settings:
+            To power real-time streaming conversations without requiring you to sign up or buy an API key, DailyFate Cloud AI relays your active prompt statelessly through our encrypted serverless gateway to our AI inference provider:
           </p>
           <ul>
-            <li data-i18n="s3_l1">Your key stays 100% on your device and is never sent to DailyFate servers.</li>
-            <li data-i18n="s3_l2">When a cloud provider is active, messages go directly from your browser to that provider under their privacy policy.</li>
-            <li data-i18n="s3_l3">You can switch back to the built-in local mode or erase your key anytime in Settings.</li>
+            <li data-i18n="s3_l1">Zero server-side chat logging: DailyFate servers do not save your messages, memories, or AI replies to disk or databases, and never train models on your reflections.</li>
+            <li data-i18n="s3_l2">Full mode choice: You can switch anytime in Settings to Offline Local Mode (zero network calls) or Bring Your Own Key (stored solely on your device and sent directly from your browser to your chosen provider).</li>
+            <li data-i18n="s3_l3">Prompt isolation: Only the active turn, recent bounded context, and up to 3 relevant memory notes are included to keep replies coherent, and you can delete memories anytime.</li>
           </ul>
 
-          <h2 data-i18n="s4_t">4. Cookieless Aggregate Counters &amp; Zero Trackers</h2>
+          <h2 data-i18n="s4_t">4. Anonymous Anti-Abuse Cookie (df_dev) &amp; Zero Ad Trackers</h2>
           <p data-i18n="s4_p">
-            DailyFate requires no sign-up and embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. To understand basic product demand and experience quality, the public site records strictly anonymous, cookieless aggregate page-view and interaction totals (numeric counters only — zero cookies, zero IP tracking, zero personal identifiers, zero chat or journal text).
+            DailyFate requires no sign-up and embeds zero third-party ad pixels, zero session-replay scripts, and zero cross-site tracking cookies. To keep free Cloud AI fair for everyone and block automated spam, our API sets a single strictly necessary, signed anonymous cookie (df_dev, HttpOnly, SameSite=Lax) containing only a random device ID used for daily fair-use turn limits — never linked to your identity, email, or chat text.
           </p>
 
           <h2 data-i18n="s5_t">5. Safety &amp; Crisis Boundary</h2>
           <p data-i18n="s5_p">
-            If a message mentions self-harm or immediate crisis, safety support triggers locally right away so you immediately see grounded care and helpline numbers (988 in the US; 400-161-9995 / 12320 in China).
+            If a message mentions self-harm, immediate crisis, or stopping prescribed medication, our safety guardrail triggers immediately before any AI model call and without using your daily quota — displaying grounded support and free helpline numbers (988 in US/Canada; 111 / 116 123 in UK; 400-161-9995 / 12320 in China) and never saving crisis text to memory.
           </p>
 
           <div class="legal-back-row">
@@ -120,21 +120,21 @@
             title: 'Privacy Policy — DailyFate',
             open_app: 'Open App',
             h1: 'Privacy Policy',
-            meta: 'DailyFate · Local-First Privacy · Updated December 2026',
-            callout: 'Plain-language summary: Your conversations, reflections, memories, and optional personal API keys stay 100% on your device and are never transmitted to DailyFate servers. We require no account, run no ads or behavioral trackers, and record only anonymous, cookieless aggregate page-view and click totals to understand basic product demand.',
+            meta: 'DailyFate · Stateless Real-AI & Local-First Privacy · Updated January 2027',
+            callout: 'Plain-language summary: Your conversations, memories, habits, and tomorrow notes are stored only on your device — never in a DailyFate database. When you use DailyFate Cloud AI (default), your message is processed statelessly to stream a real-time reply and is never logged on our servers or used for model training. We use one anonymous, signed HttpOnly fair-use cookie (df_dev) strictly to prevent automated abuse, with zero ads and zero behavioral tracking.',
             s1_t: '1. On-Device Data Storage',
-            s1_p: 'Your display name, companion preferences, conversations, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, and editable "About You" memories stay 100% on your device in your browser and are never transmitted to DailyFate servers.',
+            s1_p: 'Your display name, perspective lens, companion preferences, chat history, daily energy check-ins, habits, Stoic Control Circle notes, reflection card rituals, tomorrow notes, and editable "About You" memories are stored strictly in your browser on your device. DailyFate operates no user-account database and cannot browse your personal history.',
             s2_t: '2. Transparent & Editable Memory',
-            s2_p: 'Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all data from Settings.',
-            s3_t: '3. Optional Personal AI Key',
-            s3_p: 'Out of the box, DailyFate’s AI companions run 100% locally on your device — your chats, reflections, and memories never leave your browser. If you voluntarily enter your own third-party AI key in Settings:',
-            s3_l1: 'Your key stays 100% on your device and is never sent to DailyFate servers.',
-            s3_l2: 'When a cloud provider is active, messages go directly from your browser to that provider under their privacy policy.',
-            s3_l3: 'You can switch back to the built-in local mode or erase your key anytime in Settings.',
-            s4_t: '4. Cookieless Aggregate Counters & Zero Trackers',
-            s4_p: 'DailyFate requires no sign-up and embeds no third-party ad pixels, no session-replay scripts, and no cross-site tracking cookies. To understand basic product demand and experience quality, the public site records strictly anonymous, cookieless aggregate page-view and interaction totals (numeric counters only — zero cookies, zero IP tracking, zero personal identifiers, zero chat or journal text).',
+            s2_p: 'Whenever DailyFate remembers helpful context during chat, it appears transparently inside "About You" with a clear source label ("AI remembered" or "Added by you"). You can edit or permanently delete any individual memory at any time, or clear all local data from Settings.',
+            s3_t: '3. Stateless Real-AI Processing & Optional Personal Key',
+            s3_p: 'To power real-time streaming conversations without requiring you to sign up or buy an API key, DailyFate Cloud AI relays your active prompt statelessly through our encrypted serverless gateway to our AI inference provider:',
+            s3_l1: 'Zero server-side chat logging: DailyFate servers do not save your messages, memories, or AI replies to disk or databases, and never train models on your reflections.',
+            s3_l2: 'Full mode choice: You can switch anytime in Settings to Offline Local Mode (zero network calls) or Bring Your Own Key (stored solely on your device and sent directly from your browser to your chosen provider).',
+            s3_l3: 'Prompt isolation: Only the active turn, recent bounded context, and up to 3 relevant memory notes are included to keep replies coherent, and you can delete memories anytime.',
+            s4_t: '4. Anonymous Anti-Abuse Cookie (df_dev) & Zero Ad Trackers',
+            s4_p: 'DailyFate requires no sign-up and embeds zero third-party ad pixels, zero session-replay scripts, and zero cross-site tracking cookies. To keep free Cloud AI fair for everyone and block automated spam, our API sets a single strictly necessary, signed anonymous cookie (df_dev, HttpOnly, SameSite=Lax) containing only a random device ID used for daily fair-use turn limits — never linked to your identity, email, or chat text.',
             s5_t: '5. Safety & Crisis Boundary',
-            s5_p: 'If a message mentions self-harm or immediate crisis, safety support triggers locally right away so you immediately see grounded care and helpline numbers (988 in the US; 400-161-9995 / 12320 in China).',
+            s5_p: 'If a message mentions self-harm, immediate crisis, or stopping prescribed medication, our safety guardrail triggers immediately before any AI model call and without using your daily quota — displaying grounded support and free helpline numbers (988 in US/Canada; 111 / 116 123 in UK; 400-161-9995 / 12320 in China) and never saving crisis text to memory.',
             back_home: '← Back to Home',
             view_terms: 'Terms & AI Disclosure'
           },
@@ -142,21 +142,21 @@
             title: '隐私说明 — DailyFate',
             open_app: '进入空间',
             h1: '隐私说明',
-            meta: 'DailyFate · 本地优先隐私保护 · 2026 年 12 月更新',
-            callout: '一句话总结：你的对话、反思、个人记忆以及可选的个人 AI 密钥 100% 保留在你的设备本地，绝不上传至 DailyFate 服务器。我们不强制注册账号，不植入广告或行为追踪脚本，仅通过完全匿名、无 Cookie 的汇总计数了解基本产品需求。',
+            meta: 'DailyFate · 无状态云端 AI 与本地优先存储 · 2027 年 1 月更新',
+            callout: '一句话总结：你的聊天记录、个人记忆、微习惯与明天轻锚点仅保存在你自己的设备本地，DailyFate 不建用户数据库。默认开启 DailyFate 云端 AI 时，消息仅经加密网关无状态实时推理并流式返回，绝不在服务器端留存聊天日志，也绝不用于模型训练。我们仅使用一枚匿名签名的 HttpOnly 防刷 Cookie（df_dev）保障每日免费额度公平使用，零广告、零行为追踪。',
             s1_t: '1. 设备本地存储',
-            s1_p: '你的昵称、伙伴偏好、对话记录、每日能量打卡、微习惯、斯多葛控制圈、水彩翻牌留念以及「关于你」可编辑记忆，均 100% 保存在你当前设备的浏览器本地，绝不传输至 DailyFate 服务器。',
+            s1_p: '你的称呼、陪伴视角、伙伴偏好、聊天历史、每日能量打卡、微习惯、斯多葛控制圈、水彩翻牌留念、明天轻锚点以及「关于你」可编辑记忆，均严格保存在你当前设备的浏览器本地。DailyFate 不运营用户账号数据库，也无法翻阅你的历史记录。',
             s2_t: '2. 透明且完全可控的记忆',
-            s2_p: '对话中记住的重要上下文都会透明展示在「关于你」面板中，并标注来源（“AI 记住”或“你补充的”）。你可以随时编辑或删除任意单条记忆，也可在设置中一键清空全部数据。',
-            s3_t: '3. 可选个人云端密钥',
-            s3_p: '开箱即用状态下，DailyFate 的 AI 伙伴 100% 运行在你的设备本地，对话、反思与记忆绝不离开你的浏览器。如果你主动在设置中填写第三方 AI 密钥：',
-            s3_l1: '密钥 100% 保留在当前设备本地，绝不会发送到 DailyFate 服务器。',
-            s3_l2: '启用云端模式时，消息会由浏览器直接发送至你选择的服务商，并受该服务商隐私条款约束。',
-            s3_l3: '你可以随时切回内置本地免费模式或清空已保存的密钥。',
-            s4_t: '4. 无 Cookie 汇总计数与零广告追踪',
-            s4_p: 'DailyFate 无需注册登录，不包含第三方广告像素、录屏分析脚本或跨站追踪 Cookie。为理解基本产品需求与核心体验质量，公开站点仅记录严格匿名、无 Cookie 的页面浏览与关键交互汇总总数（纯数字计数器——零 Cookie、零 IP 追踪、零个人身份标识、绝不包含任何对话或日记文本）。',
+            s2_p: '对话中提炼出的温和上下文都会透明展示在「关于你」面板中，并标注来源（“AI 记住”或“你补充的”）。你可以随时编辑或永久删除任意单条记忆，也可在设置中一键清空全部本地数据。',
+            s3_t: '3. 无状态实时云端 AI 与可选个人密钥',
+            s3_p: '为了让你无需注册、无需自备密钥即可体验真实的实时流式 AI 陪伴，DailyFate 云端 AI 会通过加密无服务器网关将当前对话无状态转发至模型推理服务：',
+            s3_l1: '零服务器聊天留存：DailyFate 服务器不会将你的消息、记忆或 AI 回复写入磁盘或数据库，也绝不拿你的倾诉去训练模型。',
+            s3_l2: '完全自由切换：你随时可以在设置中切到「离线本地模式」（零网络请求），或使用「自带个人 API Key」（密钥仅存本机，请求由浏览器直连你选的服务商）。',
+            s3_l3: '最小必要上下文：仅携带当前消息、近期有限轮次和最多 3 条相关记忆以保证连贯性，你随时可以删除任何记忆。',
+            s4_t: '4. 匿名防滥用公平额度 Cookie（df_dev）与零广告追踪',
+            s4_p: 'DailyFate 无需注册登录，绝不植入第三方广告像素、录屏脚本或跨站追踪 Cookie。为保障免费云端 AI 对所有人公平可用并防止脚本滥用，接口会下发一枚严格必要的匿名签名 Cookie（df_dev，HttpOnly、SameSite=Lax），仅包含用于每日免费额度计数的随机设备标识——绝不关联你的真实身份、邮箱或聊天内容。',
             s5_t: '5. 安全与危机边界保护',
-            s5_p: '当输入涉及自伤或紧急危机信号时，本地安全守卫会立即触发，提供沉稳关怀与专业危机援助热线（中国大陆 400-161-9995 / 12320；美国 988）。',
+            s5_p: '当输入涉及自伤、紧急危机或自行停用处方药物时，安全守卫会在任何大模型调用之前、且不消耗每日额度的情况下立即触发，直接展示沉稳关怀与免费求助热线（中国大陆 400-161-9995 / 12320；美加 988；英国 111 / 116 123），且绝不将危机内容写入记忆。',
             back_home: '← 返回首页',
             view_terms: '使用条款与 AI 声明'
           }
